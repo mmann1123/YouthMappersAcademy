@@ -36,8 +36,9 @@ html:
   output_folder: docs
   extra_css:
     - static/custom.css
-  analytics:
-    google_analytics_id: G-J1EHVT3TZF
+  # Google Analytics is loaded from _static/google-analytics.js. Do NOT use
+  # html.analytics here: pydata-sphinx-theme hardcodes consent 'denied',
+  # which blocks GA4 from recording visits.
 
 # Files that are not part of the book's table of contents
 exclude_patterns:
