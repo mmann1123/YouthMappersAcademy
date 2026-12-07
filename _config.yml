@@ -43,8 +43,20 @@ html:
 # Files that are not part of the book's table of contents
 exclude_patterns:
   - README.md
+  - .venv/**
+  - tests/**
 
 sphinx:
   config:
     language: en
+    locale_dirs: ['locale/']
+    gettext_compact: false
+    templates_path: ['_templates']
+    html_sidebars:
+      '**':
+        - navbar-logo.html
+        - icon-links.html
+        - search-button-field.html
+        - language-switcher.html
+        - sbt-sidebar-nav.html
     html_extra_path: ['googlee63085d15fc885b1.html','sitemap2.xml']

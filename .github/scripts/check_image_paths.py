@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parents[2]
 # Not part of the book's table of contents (mirrors exclude_patterns in
 # _config.yml). Add more names here if the book grows non-content markdown.
 EXCLUDE_NAMES = {"README.md"}
-EXCLUDE_DIR_PARTS = {"_build", "docs", ".github"}
+EXCLUDE_DIR_PARTS = {"_build", "docs", ".github", ".venv"}
 
 # Markdown image:  ![alt](dest "optional title")
 #   dest is either <bracketed> (may contain spaces) or runs to whitespace/paren.
