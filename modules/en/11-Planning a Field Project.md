@@ -1,5 +1,10 @@
 ---
+numbering:
+  headings:
+    enabled: true
+    enumerator: "11.%s"
 title: "Planning a Field Project"
+short_title: "11. Planning a Field Project"
 author: "YouthMappers Academy"
 date: "2024"
 update: "2026"
@@ -31,7 +36,7 @@ The key to successful field work is a meticulously planned tactical approach to 
 
 ### Overview 
 
-```{image} Module11_Static/11.1.png
+```{image} ../../assets/modules/11/11.1.png
 :alt: alt text
 :width: 100px
 ```
@@ -47,7 +52,7 @@ In a couple of words, brainstorm your answer to the following question:
 ### What is a Problem Statement?
 A problem statement is a short description of issues you intend to address through the course of your research. It should contain a clear and concise articulation of the issues themselves, the end goal of any intervention you propose, and the methods used to get there. A good problem statement should outline any data to be collected and include a preliminary acknowledgment of the primary stakeholders involved and a specific geographic scope for the assignment.
 
-```{image} Module11_Static/11.2.png
+```{image} ../../assets/modules/11/11.2.png
 :alt: alt text
 :width: 100px
 ```
@@ -112,7 +117,7 @@ The question of “Why” a particular issue requires attention may seem entirel
 ### Key Points to Remember When Writing Your Statement 
 The following recommendations refer to the tone of the written statement itself. These tips won’t help you to construct your statement, but they will ensure that in its written format it is accessible to the widest possible audience.
 
-```{image} Module11_Static/11.3.png
+```{image} ../../assets/modules/11/11.3.png
 :alt: alt text
 :width: 100px
 ```
@@ -125,7 +130,7 @@ The following recommendations refer to the tone of the written statement itself.
 
 ## Identifying and Engaging Your Stakeholders 
 ### Overview 
-```{image} Module11_Static/11.4.png
+```{image} ../../assets/modules/11/11.4.png
 :alt: alt text
 :width: 100px
 ```
@@ -155,7 +160,7 @@ YouthMappers Blogspot: Power Mapping Brings Rapid Reliable Energy to Rural Commu
 
 Mapillary, now part of Meta, collaborated with YouthMappers, researchers at Arizona State University, the OSM chapter in Sierra Leone, and other partners on an initiative to map fundamental spatial features that support the design and installation of mini-grids in rural areas. Learn more about Mapillary [here](https://www.mapillary.com/) 
 
-![alt text](Module11_Static/11.5.png)
+![alt text](../../assets/modules/11/11.5.png)
 ```
 
 ### Stakeholder Mapping 
@@ -163,7 +168,7 @@ Different stakeholder groups will be engaged to greater and lesser degrees, with
 
 Many disciplines engage in a formal process of stakeholder mapping. This isn’t the type of mapping that we’re used to⏤it’s more like a brainstorming exercise to identify all interested parties, and the degree to which we anticipate their level of interest and engagement in the planned activity. There are many different takes on what constitutes “stakeholder mapping”, but the simplified grid below gives you an idea of some basic sliding categories that can help you categorize and prioritize your stakeholders. 
 
-```{image} Module11_Static/11.6.png
+```{image} ../../assets/modules/11/11.6.png
 :alt: alt text
 :width: 100px
 ```
@@ -174,7 +179,7 @@ Many disciplines engage in a formal process of stakeholder mapping. This isn’t
 
 Plotting each identified stakeholder along a simple chart will help you to manage your stakeholder relationships more effectively. You won’t be able to satisfy the needs of every stakeholder, therefore, prioritization and open communication will be important factors to keep things running smoothly to and manage expectations accordingly.
 
-![alt text](Module11_Static/11.7.png)
+![alt text](../../assets/modules/11/11.7.png)
 
 Stakeholder engagement will also help you to develop and refine your data model. In many cases, the needs that you anticipated, based on YOUR understanding of the problem, may not be the same needs as those experiencing the problem firsthand. 
 
@@ -188,15 +193,15 @@ In the activity below, you will practice prioritizing stakeholders by plotting t
 
 **Instructions:** Read through the following scenario and list of stakeholders. Then, based on the scenario, plot each stakeholder onto the stakeholder interest and influence chart. Once you have assigned all of the orange dots, look below to check your answers. 
 
-![alt text](Module11_Static/11.8.png)
+![alt text](../../assets/modules/11/11.8.png)
 
 **Answers:**
-![alt text](Module11_Static/11.9.png)
+![alt text](../../assets/modules/11/11.9.png)
 
 ### Let's Revisit Ethics 
 In Course 1 we learned about the importance of ethics and etiquette in the open-source community. Ethics are a set of moral principles adhered to by a particular group in fulfillment of their mission. YouthMappers is committed to providing free and open data for all, in a principled and inclusive way. This is true of data that we generate through remote workflows, such as tracing from drone or satellite imagery, and the data that we collect “on-the-ground” while embedded in the community.
 
-![alt text](Module11_Static/11.10.png)
+![alt text](../../assets/modules/11/11.10.png)
 
 **WE VALUE PEOPLE:** We are mindful that our intent is to create a global map that is of the people, for the people, and by the people. We advocate for collaborative mapping that is grassroots and democratically based so communities can thrive.
 
@@ -239,7 +244,7 @@ Depending on the problem that you are trying to address, you may want to categor
 ### Where to Start? 
 The easiest way to begin your assessment is a simple web search. Some of the base data layers you need may be openly available from trusted sources, such as the [Humanitarian Data Exchange (HDX)](https://data.humdata.org/ ). 
 
-```{image} Module11_Static/11.11.png
+```{image} ../../assets/modules/11/11.11.png
 :alt: alt text
 :width: 100px
 ```
@@ -250,7 +255,7 @@ As you progress in your stakeholder engagement, you may have access to unpublish
 
 ## Field Work Strategy
 ### Overview 
-```{image} Module11_Static/11.12.png
+```{image} ../../assets/modules/11/11.12.png
 :alt: alt text
 :width: 100px
 ```
@@ -260,7 +265,7 @@ Planning is key to a successful field work campaign. Therefore, one of the most 
 ### What is a Field Work Strategy?
 A field work strategy is a meticulously planned tactical approach to your data collection process. A strategy is composed of a series of interrelated tasks, each with its own to-do list, logistical requirements, and timeline; it also acknowledges any important dependencies that might affect the overall progress and ultimate success of the data collection exercise.
 
-```{image} Module11_Static/11.13.png
+```{image} ../../assets/modules/11/11.13.png
 :alt: alt text
 :width: 100px
 ```
@@ -280,7 +285,7 @@ The tasks in a typical data collection project are somewhat linear, therefore, a
 #### What is Dependency in the Context of Project Management?
 Dependency in project management refers to the management of a series of interrelated tasks, whose timing must be carefully sequenced to ensure the project runs smoothly.
 
-```{image} Module11_Static/11.14.png
+```{image} ../../assets/modules/11/11.14.png
 :alt: alt text
 :width: 100px
 ```
@@ -296,7 +301,7 @@ YouthMappers Blogspot: My Experience in Chepang Community Mapping
 
 Read Sunil’s experience participating in fieldwork as part of “Trails and Community Infrastructure Mapping and Field Survey of Raksirang and Kailash Rural Municipality”, prioritizing the Chepang community. The Chepang community, also known as Praja, is one of the highly marginalized indigenous nationalities and resource-poor tribes of Nepal.
 
-![alt text](Module11_Static/11.15.png)
+![alt text](../../assets/modules/11/11.15.png)
 
 ```
 #### Key Tasks Activity 
@@ -310,7 +315,7 @@ The data model needs to not only reflect the basic tagging system of OSM, but al
 
 2. **Field Data Collection:**
 
-```{image} Module11_Static/11.16.png
+```{image} ../../assets/modules/11/11.16.png
 :alt: alt text
 :width: 100px
 ```
@@ -328,7 +333,7 @@ During the remote mapping phase, you will trace map features within the study ar
 
 You will need to plan for training activities which will include the development of training materials and plans for hosting (which could include booking a space and providing machines). Even if the team you assemble to assist with remote mapping activities is experienced, it is still advisable to hold a training session.
 
-```{image} Module11_Static/11.17.png
+```{image} ../../assets/modules/11/11.17.png
 :alt: alt text
 :width: 100px
 ```
@@ -388,7 +393,7 @@ Read through each of the key tasks outlined above, then come back and order the 
 ### Overview 
 As previously mentioned, the tasks in a field data collection project are somewhat linear, therefore, as part of your strategy development, you will have to determine dependencies between these tasks so that the project can continue to progress should one element encounter issues.  
 
-```{image} Module11_Static/11.18.png
+```{image} ../../assets/modules/11/11.18.png
 :alt: alt text
 :width: 100px
 ```
@@ -486,7 +491,7 @@ The following competencies derived from both the Geospatial Technology Competenc
   ### Congratulations! 
   Congratulations on completing Course 11: Planning a Field Project of the YouthMappers Academy series!
 
-![alt text](Module11_Static/11.19.png) -->
+![alt text](../../assets/modules/11/11.19.png) -->
 
 
 

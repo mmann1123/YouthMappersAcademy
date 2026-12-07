@@ -5,13 +5,9 @@
   var menu = document.createElement("nav");
   menu.className = "ym-language-switcher";
   menu.setAttribute("aria-label", "Languages");
-  var label = document.createElement("label");
-  label.textContent = "Language";
-  label.htmlFor = "ym-language-select";
-  menu.appendChild(label);
-
   var select = document.createElement("select");
   select.id = "ym-language-select";
+  select.setAttribute("aria-label", "Language");
   menu.appendChild(select);
 
   config.languages.forEach(function (language) {
@@ -39,7 +35,8 @@
     if (document.documentElement.lang !== contentLanguage) {
       document.documentElement.lang = contentLanguage;
     }
-    config.languages.forEach(function (language) {
+    config.languages.forEach(function (language, index) {
+      select.options[index].disabled = !links[language.code];
       if (links[language.code] === path && select.value !== language.code) {
         select.value = language.code;
       }

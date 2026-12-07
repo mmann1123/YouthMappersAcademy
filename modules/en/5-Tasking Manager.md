@@ -1,5 +1,10 @@
 ---
+numbering:
+  headings:
+    enabled: true
+    enumerator: "5.%s"
 title: "Tasking Manager"
+short_title: "5. Tasking Manager"
 author: "YouthMappers Academy"
 date: "2024"
 update: "2026"
@@ -33,7 +38,7 @@ The [OSM Tasking Manager](https://tasks.hotosm.org/) is a platform developed by 
 
 This incredibly effective tasking system allows mappers all over the world to coordinate on specific geographical areas in the most efficient way. 
 
-![alt text](Module5_Static/5.0.png)
+![alt text](../../assets/modules/5/5.0.png)
 
 ## Navigating the Interface 
 
@@ -61,11 +66,11 @@ See how to sign up and log in to the HOT Tasking Manager before you start mappin
 
 To find a project to work on, click on "[Explore Projects](https://tasks.hotosm.org/explore?omitMapResults=1)" near the top of the page. This will bring up the dashboard which shows the active projects sorted by priority, with the most urgent project tiles listed first. There is also a toggle button in the upper right corner to turn on/off the project map locator if you would like a visual of current projects.
 
-![alt text](Module5_Static/5.3.2.png) 
+![alt text](../../assets/modules/5/5.3.2.png)
 
 ### Filter Tools
 
-```{image} Module5_Static/5.1.png
+```{image} ../../assets/modules/5/5.1.png
 :alt: alt text
 :width: 150px
 
@@ -83,7 +88,7 @@ The tasks used in this lesson may be complete by the time of publication, but do
 
 2. This will bring up the overview page of the project which will present additional information, such as who set up the project, why it is important, what features to map or imagery to use, and a detailed description.  
 
-```{image} Module5_Static/5.2.png
+```{image} ../../assets/modules/5/5.2.png
 :alt: alt text
 :width: 150px 
 
@@ -104,7 +109,7 @@ Additional components can be found at the bottom of the task description. TNotic
 
 4. To begin mapping, zoom in on the map and click on a specific task square that is *Available for mapping* (the white/transparent squares on the map), then click the *Map selected task button* in the bottom right.
 
-![alt text](Module5_Static/5.3.png)
+![alt text](../../assets/modules/5/5.3.png)
 
 5. Tasks with black locks indicate tasks locked by other mappers. The task you have chosen will display a red lock icon, indicating that it is currently locked by you. 
 
@@ -124,7 +129,7 @@ Always include the **#YouthMappers** hashtag in your changeset comment when mapp
 
 Once you have saved and uploaded your map edits in the embedded version of iD, you need to update the HOT Tasking Manager Task Status.
 
-```{image} Module5_Static/5.4.png
+```{image} ../../assets/modules/5/5.4.png
 :alt: alt text
 :width: 150px
 
@@ -132,7 +137,7 @@ Once you have saved and uploaded your map edits in the embedded version of iD, y
 
 3. You will update the HOT Tasking Manager **Task Status** by answering the question: **Is this task completely mapped?**
 
-```{image} Module5_Static/5.5.png
+```{image} ../../assets/modules/5/5.5.png
 :alt: alt text
 :width: 150px
 
@@ -165,7 +170,7 @@ By **Nishan Kumar Aryal**, YouthMappers Regional Ambassador — Asia Pacific
 
 When working in a collaborative environment, clear and polite communication is key to achieving the project goals (something we have already discussed in the OSM Code of Conduct). The Tasking Manager allows contributors to ask questions, make comments, and provide information as needed.
 
-```{image} Module5_Static/5.6.png
+```{image} ../../assets/modules/5/5.6.png
 :alt: alt text
 :width: 100px
 
@@ -176,7 +181,7 @@ Each project has a “Questions and Comments” section on the main page of the 
 
 ### Task Communication 
 
-```{image} Module5_Static/5.7.png
+```{image} ../../assets/modules/5/5.7.png
 :alt: alt text
 :width: 150px
 
@@ -192,7 +197,7 @@ When you click the **Submit Task** button, immediately below the **Comment** tex
 
 The image below illustrates the screen that follows the submission of a task by clicking the **Submit Task** button.
 
-```{image} Module5_Static/5.8.png
+```{image} ../../assets/modules/5/5.8.png
 :alt: alt text
 :width: 150px
 
@@ -207,7 +212,7 @@ Refer to the websites linked below to learn more about the Tasking Manager.
 
 - [TeachOSM Tasking Manager](https://tasks.teachosm.org/learn/map): For projects that do not have a humanitarian context. This site can host your chapter projects and provides the same functionality of the HOT Tasking Manager.
 
-```{image} Module5_Static/5.9.png
+```{image} ../../assets/modules/5/5.9.png
 :alt: alt text
 :width: 100px
 
@@ -281,4 +286,4 @@ The following competencies derived from both the Geospatial Technology Competenc
 
 Congratulations on completing Course 5: The Tasking Manager of the YouthMappers Academy series! 
 
-![alt text](Module5_Static/5.11.gif) -->
+![alt text](../../assets/modules/5/5.11.gif) -->

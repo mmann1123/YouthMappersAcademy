@@ -1,5 +1,10 @@
 ---
+numbering:
+  headings:
+    enabled: true
+    enumerator: "12.%s"
 title: "Field Survey Development"
+short_title: "12. Field Survey Development"
 author: "YouthMappers Academy"
 date: "2024"
 update: "2026"
@@ -26,7 +31,7 @@ Welcome to Course 12 of the YouthMappers Academy. In this course, we will look a
 ## What is a Survey?
 
 ### Overview 
-```{image} Module12_Static/12.1.png
+```{image} ../../assets/modules/12/12.1.png
 :alt: alt text
 :width: 100px
 ```
@@ -53,13 +58,13 @@ There are a few simple rules when it comes to crafting survey questions. These r
 #### Keep it simple
 A question shouldn’t raise more questions. Questions should be clearly worded, short, simple, and specific. Avoid using complex words, technical terms, jargon, and phrases that are difficult to understand. Instead, use language that is commonly used by both surveyors and respondents. This is true in cases where the surveyor is simply observing and reporting on a specific feature in the field, or, where a surveyor is directing a question to a respondent.
 
-![alt text](Module12_Static/12.2.png)
+![alt text](../../assets/modules/12/12.2.png)
 
 #### No double-barreled questions
 Do not ask double-barreled questions. In other words, don’t ask questions that touch on more than one issue, but only give one opportunity for response. Follow-up questions are the simplest way to get more detailed information about a topic or feature while keeping the confusion to a minimum (remember, in OSM, features can have many tags).
   - If follow-up questions are required for the same map feature, many data collection apps have a feature called skip-logic. Skip-logic creates a custom path through a set of survey questions that varies based on a respondent's previous answers.
 
-```{image} Module12_Static/12.3.png
+```{image} ../../assets/modules/12/12.3.png
 :alt: alt text
 :width: 100px
 ```
@@ -73,7 +78,7 @@ Do not assume the participants (or data collectors) are familiar with your indus
 
 #### All terms should be clearly defined (and illustrated if possible)
 If it is important to use specific terms as part of the survey, make sure your training involves a proper definition and description of the term and its usage. This should also be reiterated in either field notes, or as a note that appears with the question. In cases where your survey will involve the categorization of a geographic feature in the field, it is a good idea to include example photos of the different options as part of the training materials (and perhaps also as part of the field packet that surveyors will take to the field). Reinforcement is the best way to communicate a new or important concept. 
-```{image} Module12_Static/12.4.png
+```{image} ../../assets/modules/12/12.4.png
 :alt: alt text
 :width: 100px
 ```
@@ -87,7 +92,7 @@ It is very important to double-check the phrasing and any subsequent translation
 #### Avoid the use of negative words
 Using negative words in questions confuses people. For example: “Did you not?” or “Do you not?” It’s also leading and assumptive of the answer. Ask something in a clear fashion that allows for an unbiased yes/no answer.
 
-```{image} Module12_Static/12.5.png
+```{image} ../../assets/modules/12/12.5.png
 :alt: alt text
 :width: 100px
 ```
@@ -98,7 +103,7 @@ In certain cases, you may need to translate your survey/questionnaire into one o
 ### Question Response Style 
 Most survey instruments will be composed of a series of questions or prompts. There are two main styles of response to survey questions.
 
-```{image} Module12_Static/12.6.png
+```{image} ../../assets/modules/12/12.6.png
 :alt: alt text
 :width: 100px
 
@@ -109,7 +114,7 @@ Most survey instruments will be composed of a series of questions or prompts. Th
 
 - **Open-ended response questions** allow respondents to answer in their own words. There are several advantages to this. Respondents may apply increased amounts of reflection to their answers and critical unanticipated perspectives may emerge. Sometimes, answers to open questions may be difficult to interpret and answers may be spread over many categories, making them hard to analyze. For the purposes of feature identification, open-ended questions make proper categorization almost impossible, and the inclusion of an “other” option at the end of a closed range of choice is a good middle ground. We rarely use open-ended responses when collecting geospatial data attributes, as consistency is key. Open-ended questions are more suited to a focus group discussion setting, where you can also feature a participatory mapping component. Participants can talk about the features that have been mapped (or will be mapped) and provide insight on changes over time, or the factors that contribute to these changes. Focus groups can provide an additional layer of contextual detail to a traditional field mapping exercise, and can potentially help refine the approach and data model if held before the actual survey itself. 
 
-![alt text](Module12_Static/12.7.png)
+![alt text](../../assets/modules/12/12.7.png)
 
 ### Training Your Data Collectors
 A clear set of instructions and adequate training are always required in advance of any field data collection effort. Even if your support team has worked closely with you throughout the preparation process, training allows for consistency of approach and an opportunity for any last-minute questions. Training is particularly important if your surveyors are filling out the questionnaire alone, and will not have the opportunity to check-in “on the fly” (though this can be facilitated through a group chat function, using something like WhatsApp). 
@@ -123,7 +128,7 @@ YouthMappers Blogspot: SETCO YouthMappers train for Women's Connect Challenge Ta
 
 Through the Women Connect Challenge project in Serengeti, Tanzania, HOT conducted a one-day OpenStreetMap introductory training at Serengeti Tourism College, located in Mugumu, Mara Region Tanzania. The tourism school is the only institution of higher learning in Mugumu town, the administrative seat of the Serengeti District. The purpose of the training was to develop the capacity of the students in the use of OpenStreetMap and also initiate the creation of a YouthMappers chapter whose members could also contribute to the Women Connect Challenge project through Crowd2map Tanzania.
 
-![alt text](Module12_Static/12.8.png)
+![alt text](../../assets/modules/12/12.8.png)
 
 ```
 
@@ -141,7 +146,7 @@ Most of the application (app) based tools featured in this course capture the ge
 
 [Open Data Kit (ODK)](https://opendatakit.org/) is a free and open-source set of tools that help organizations author, field, and manage mobile data collection solutions. 
 
-![alt text](Module12_Static/12.9.png)
+![alt text](../../assets/modules/12/12.9.png)
 
 ODK Collect is an Android app that replaces paper forms used in survey-based data gathering. It supports a wide range of question and answer types, and is designed to work well without network connectivity. Forms can be created using spreadsheet software (such as Excel, Google Forms, or LibreCalc) or using the [ODK Form Builder](https://forum.getodk.org/t/build-permanently-shut-down-on-feb-1st-2024/43570). If you are new to using mobile data collection apps, it’s recommended that you make full use of the form builders developed to work directly with the tool in question.
 
@@ -149,7 +154,7 @@ ODK Collect is an Android app that replaces paper forms used in survey-based dat
 
 [OpenMapKit (OMK)](https://hotosm.github.io/pdc-documentation/pdfs/en/03_menggunakan_aplikasi_omk.pdf) is an extension of ODK Collect that launches directly from within ODK Collect when an OSM question type is enabled in a standard survey. It is what allows you to browse OSM features and create and edit OSM tags.  
 
-![alt text](Module12_Static/12.11.png)
+![alt text](../../assets/modules/12/12.11.png)
 
 The main difference between ODK and OMK is that OpenMapKit allows users to tag polygons, such as buildings, that already exist in OSM instead of only being able to add data to GPS points. Forms for OMK are slightly altered from ODK forms to incorporate the OSM tagging scheme and need to be built using spreadsheet software (such as Excel or LibreCalc). This is a much more advanced setup and deployment than standard ODK. You will need to generate extremely high-quality data during your remote mapping stage and be comfortable with simple server setup and management (web-based is fine) to facilitate data transfer with your surveyor's mobile devices.
 
@@ -165,12 +170,12 @@ KoBo is seen as a more streamlined and complete solution to the entire survey wo
 
 [Maps.Me](https://maps.me/) is a mobile application that allows users to use and navigate OpenStreetMap offline. In addition to navigation, users can use Maps.Me to collect data and upload it to OSM when connection allows. Maps.Me limits OSM additions to point data and has a limited selection of tags that can be entered. It is a quick and lightweight alternative to some of the other applications mentioned above.
 
-![alt text](Module12_Static/12.12.png)
+![alt text](../../assets/modules/12/12.12.png)
 
 #### Field Papers
 [Field Papers](https://fieldpapers.org/) is the only analog contender in the mix here. Developed by Stamen Design, Field Papers is a web-based tool that allows you to create a printable map atlas using OpenStreetMap as your base map. It is an easy, low-tech way to support data collection in the field, without the need for handheld devices and potentially complicated server setup.
 
-![alt text](Module12_Static/12.13.png)
+![alt text](../../assets/modules/12/12.13.png)
 
 The Field Papers workflow is quite simple:
 
@@ -207,7 +212,7 @@ Discover how HTU YouthMappers partnered with the Ghana National Fire Service (Ho
 ### Overview
 The data collection process starts by translating data models into forms that can be read by data collection software such as OpenDataKit or KoboCollect. For each software type, this process can look different⏤either building xlsforms in spreadsheet software or using online builders (which is probably the recommended path for new users). Once completed, these forms are uploaded onto mobile data collection devices.
 
-```{image} Module12_Static/12.15.png
+```{image} ../../assets/modules/12/12.15.png
 :alt: alt text
 :width: 100px
 ```
@@ -215,7 +220,7 @@ The data collection process starts by translating data models into forms that ca
 
 In the field, mappers open the applications and when they reach the object they wish to map, they initiate a fresh survey (usually by collecting a GPS point), and progress through the series of survey questions to collect the attribute/tag data. Both geospatial and attribute data are saved directly to the device (unless you have good connectivity and an option to push data directly to your server). After data collection, teams review data in JOSM before uploading it to OSM. Kobo provides an additional environment where teams can aggregate and analyze the raw data on the Kobo Toolbox. 
 
-```{image} Module12_Static/12.16.png
+```{image} ../../assets/modules/12/12.16.png
 :alt: alt text
 :width: 100px
 ```
@@ -232,16 +237,16 @@ In the following section, you will learn the pros and cons of the following data
 
 1. **Paper Workflow:**
 
-![alt text](Module12_Static/12.18.png)
+![alt text](../../assets/modules/12/12.18.png)
 
 
 2. **Paper/Digital Hybrid Worflow**
 
-![alt text](Module12_Static/12.20..png)
+![alt text](../../assets/modules/12/12.20..png)
 
 3. **Digital Workflow**
 
-![alt text](Module12_Static/12.22.png)
+![alt text](../../assets/modules/12/12.22.png)
 
 ### Additional Field Logistics
 Designing your survey and deciding which tools and workflow to follow are critical aspects of field work preparation. In addition to these tasks, there are several other practical considerations:
@@ -261,7 +266,7 @@ When working in the field, be polite and engage with residents and other people 
 ## Want to Dig a Little Deeper?
 Refer to the information below to learn more about field survey development.
 
-```{image} Module12_Static/12.23.png
+```{image} ../../assets/modules/12/12.23.png
 :alt: alt text
 :width: 100px
 ```
@@ -371,4 +376,4 @@ The following competencies derived from both the Geospatial Technology Competenc
 <!-- ### Congratulations!
 Congratulations on completing Course 12: Field Survey Development of the YouthMappers Academy series! 
 
-![alt text](Module12_Static/12.25.png) -->
+![alt text](../../assets/modules/12/12.25.png) -->

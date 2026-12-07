@@ -12,84 +12,44 @@ The Academy offers two learning tracks:
 
 These self-paced modules are designed not only to build practical skills but also to inspire critical thinking and community engagement around open geospatial data. Whether you’re contributing to humanitarian efforts, supporting research, or strengthening your local mapping chapter, the YouthMappers Academy is your gateway to impactful learning and meaningful action.
 
-To access the web book please go to [https://mmann1123.github.io/YouthMappersAcademy/](https://mmann1123.github.io/YouthMappersAcademy/)
+## Build locally
 
-## Build the book
-
-Install the dependencies in a Python environment:
+Install the requirements and build the book with Python 3.11 or later:
 
 ```bash
 pip install -r requirements.txt
-```
-
-Build the English book and any available translations:
-
-```bash
 python .github/scripts/build_multilingual.py --strict
-```
-
-Serve the generated site locally (opening the HTML as a file will not resolve
-the site's absolute asset URLs):
-
-```bash
 python -m http.server 8000 --directory _build/html
 ```
 
-Visit <http://localhost:8000/>. The book uses Jupyter Book 2 and its `myst.yml`
-configuration. French, Spanish and Brazilian Portuguese are published under
-`fr/`, `es/` and `pt-br/` when translations exist. The language links open the
-same page in another language.
+Open <http://localhost:8000/>. The build includes English and the available
+translations. Use the language selector to switch between versions of a page.
 
-Jupyter Book 2 uses new page URLs; the build creates redirects from the old
-`.html` URLs, retaining query strings and fragments. GitHub Pages builds set
-the correct base path automatically. For a manual build hosted below a path,
-pass `--base-url /path` and serve the output at that path. The default local
-build uses the domain root.
+## Edit and translate
 
-Some original page metadata contains only a year. Because Jupyter Book 2
-otherwise displays that as January 1, the build omits those imprecise dates
-from rendered pages while leaving the source files unchanged. Full dates are
-rendered normally. The legacy `update` and `updated` metadata fields remain
-in the source but are not displayed by Jupyter Book 2.
+Lessons are Markdown files in `modules/en/`, with shared images and other
+files in `assets/`. Each language has its own directory and table of contents,
+such as `modules/es/toc.yml`. Paths in a TOC are relative to that directory.
 
-## Translating
+To translate a lesson:
 
-The English Markdown files at the repository root remain the source of truth.
-To translate a page, copy it into a language directory with the **same
-relative path and filename**, and edit the copy. For example:
+1. Copy the English Markdown file into the language directory and translate it.
+   The filename can change, but keep its leading ID (for example `1-` for
+   module 1, `0-` for the introduction, or `EX1` for the exercise).
+2. Update the corresponding entry in the language's `toc.yml`. Translate its
+   project title and group names as needed.
+3. Keep the lesson's numbering settings, translate its `title` and
+   `short_title`, and preserve its MyST markup and relative `../../assets/`
+   links.
 
-```text
-intro.md                         # English
-languages/es/intro.md            # Spanish
-languages/fr/intro.md            # French
-languages/pr/intro.md            # Brazilian Portuguese
-languages/es/2-Mapping with ID Editor.md
-```
+An untranslated page can be omitted from the language's TOC or included using
+an English path, such as `../en/2-Mapping with ID Editor.md`. A language is
+unavailable in the selector on pages omitted from its TOC. The Spanish
+introduction and first lesson are examples; their bodies still need translation.
 
-Keep image and other relative links as they appear in the English file: each
-translated page is built in the same position as its English counterpart and
-uses the shared assets. Preserve MyST markup, labels, and cross-references.
-Some absolute links point to the English site and should be reviewed.
+## Publishing
 
-The builder adds a language to the selector as soon as its directory contains
-at least one Markdown file. Pages without a translation fall back to English;
-the builder does not translate content or track changes to the English source.
-Check translated pages when the English originals change. `pr` is the directory
-name for Brazilian Portuguese; its site URL is `pt-br/` and its HTML language
-code is `pt-BR`. To add another language, add its directory name, display
-name, URL prefix and HTML language code to `LANGUAGES` in
-`.github/scripts/build_multilingual.py`.
-The v2 theme's built-in interface and the shared table-of-contents group names
-remain in English; translating Markdown pages does not translate the theme.
-
-To check the translation workflow locally, run:
-
-```bash
-python -m unittest discover -s tests
-node --test tests/test_language_switcher.js
-python .github/scripts/build_multilingual.py --strict
-```
-
-The Spanish introduction and first module are starting examples: their headings
-are translated, but their bodies still need translation. Other Spanish pages
-fall back to English.
+The GitHub Pages workflow builds and publishes the book when `main` changes.
+For a manual deployment under a subpath, build with `--base-url /path` and
+run `python generate_site_map.py --site-url https://example.org/path/` after
+the build.

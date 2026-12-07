@@ -1,0 +1,25 @@
+version: 1
+project:
+  title: Academia de YouthMappers
+  toc:
+  - file: 0-Introduccion.md
+  - title: Trayectoria introductoria
+    children:
+    - file: 1-El ecosistema de OSM.md
+    # - file: ../en/2-Mapping with ID Editor.md
+    # - file: ../en/3-Imagery Interpretation.md
+    # - file: ../en/4-The OpenStreetMap Data Model.md
+    # - file: ../en/5-Tasking Manager.md
+    # - file: ../en/6-Chapter Management.md
+  - title: Trayectoria avanzada
+    children:
+    # - file: ../en/7-JOSM 1 - Introduction to Mapping With JOSM.md
+    # - file: ../en/8-JOSM 2 - Advanced JOSM.md
+    # - file: ../en/9-Data Management in OSM.md
+    # - file: ../en/10-Gender Perspectives.md
+    # - file: ../en/11-Planning a Field Project.md
+    # - file: ../en/12-Field Survey Development.md
+    # - file: ../en/13-Introduction to 3D Data.md
+  - title: Ejercicios
+    children:
+    # - file: ../en/EX1_field_data_collection.md
