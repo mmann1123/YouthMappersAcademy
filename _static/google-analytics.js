@@ -1,7 +1,6 @@
 // Google Analytics 4 (G-J1EHVT3TZF) with Consent Mode v2.
-// Loaded on every page automatically by Jupyter Book (all *.js in _static/).
-// Kept here instead of html.analytics in _config.yml because pydata-sphinx-theme
-// sets analytics_storage to 'denied' everywhere with no way to grant it.
+// Loaded by the multilingual static-site build rather than the theme's
+// analytics setting, so the existing consent behavior is preserved.
 //
 // Behaviour:
 // - EU/EEA, UK and Switzerland: analytics is OFF until the visitor accepts
@@ -9,7 +8,7 @@
 // - Everywhere else: analytics is ON by default.
 // - Ad storage is always denied (the site does not use ads).
 // - A banner asks for consent if the browser timezone is in Europe. Choices are
-//   stored in localStorage; a "Cookie settings" link in the footer reopens it.
+//   stored in localStorage; a "Cookie settings" link reopens it.
 (function () {
   var GA_ID = "G-J1EHVT3TZF";
   var STORAGE_KEY = "ym-analytics-consent"; // "granted" | "denied"
@@ -72,7 +71,7 @@
     box.innerHTML =
       '<p>We use Google Analytics cookies to understand how learners use ' +
       'YouthMappers Academy. No ads, and you can change your choice any time ' +
-      'via "Cookie settings" at the bottom of the page.</p>' +
+      'via "Cookie settings".</p>' +
       '<div class="ym-consent-buttons">' +
       '<button type="button" data-choice="denied">Decline</button>' +
       '<button type="button" data-choice="granted" class="ym-primary">Accept</button>' +
@@ -87,9 +86,10 @@
   }
 
   function addSettingsLink() {
-    var footer = document.querySelector("footer.bd-footer-content") ||
-                 document.querySelector("footer");
-    if (!footer || document.getElementById("ym-consent-link")) return;
+    var container = document.querySelector("footer.bd-footer-content") ||
+                    document.querySelector("footer") ||
+                    document.querySelector(".myst-top-nav-bar");
+    if (!container || document.getElementById("ym-consent-link")) return;
     var p = document.createElement("p");
     p.className = "ym-consent-link-wrap";
     var a = document.createElement("a");
@@ -98,12 +98,13 @@
     a.textContent = "Cookie settings";
     a.addEventListener("click", function (ev) { ev.preventDefault(); showBanner(); });
     p.appendChild(a);
-    footer.appendChild(p);
+    container.appendChild(p);
   }
 
   function init() {
     addSettingsLink();
     if (!getChoice() && inEuropeTimezone()) showBanner();
+    new MutationObserver(addSettingsLink).observe(document.body, { childList: true, subtree: true });
   }
 
   if (document.readyState === "loading") {

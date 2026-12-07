@@ -16,6 +16,6 @@ Deepen your knowledge with advanced JOSM techniques, validation workflows, data 
 
 These self-paced modules are designed not only to build practical skills but also to inspire critical thinking and community engagement around open geospatial data. Whether you’re contributing to humanitarian efforts, supporting research, or strengthening your local mapping chapter, the YouthMappers Academy is your gateway to impactful learning and meaningful action.
 
-```{tableofcontents}
-
+```{toc}
+:context: project
 ```

@@ -350,16 +350,16 @@ It is of vital importance to be constructive and courteous to other mappers, esp
 In many cases, our mappers do a good job, and we don’t need to change much (if anything) in their submissions. It’s still important for this work to be recognized and appreciated. Sending a short, simple message to a mapper lets them know we appreciate what they’re doing, and the effort can really encourage participation and retention. 
 
 ```{note}
-Make sure to include @theirusername so that the message is flagged for their attention.
+Make sure to include \@theirusername so that the message is flagged for their attention.
 ```
 
 ![alt text](Module8_Static/8.27.png)
 
 Example messages include:
-- Hi @username! Thank you for mapping! Keep up the good work!
-- Thanks for mapping! @username Great work!
-- Great mapping @username!
-- Thank you @username for taking the time to map!
+- Hi \@username! Thank you for mapping! Keep up the good work!
+- Thanks for mapping! \@username Great work!
+- Great mapping \@username!
+- Thank you \@username for taking the time to map!
 
 More often than not, the edits we ask mappers to revisit are very minor. It’s important to communicate appreciation to mappers for work well done, while following up with constructive advice about how to fix their errors. If you plan to spend significant time as a validator, it’s probably a good idea to develop a playbook of your own, with some “go-to” message strings that can be edited and/or repurposed on a case-by-case basis.
 
@@ -376,34 +376,34 @@ The YouthMappers Validation Hub is formed of experienced student mappers whose g
 Some typical messages for rather minor corrections would go as follows:
 
 **Square Buildings**
-- Hi @username, thank you for mapping. Just a reminder to make sure you square your buildings either by using the ‘Q’ key after you tag it, or by right-clicking on the building and clicking the square button. This will ensure that all buildings are uniform and more accurate.
-- Thanks for mapping! @username Make sure to always square your buildings using the ‘q’ key. Great work!
+- Hi \@username, thank you for mapping. Just a reminder to make sure you square your buildings either by using the ‘Q’ key after you tag it, or by right-clicking on the building and clicking the square button. This will ensure that all buildings are uniform and more accurate.
+- Thanks for mapping! \@username Make sure to always square your buildings using the ‘q’ key. Great work!
 
 **Mark as Complete**
-- Thanks for mapping! @username make sure to only select “Mark as completely mapped” if all of the features stated in the instructions have been traced. If not, select “Stop Mapping”. Hope to see you mapping again soon!
-- Hi @username! Thank you for mapping! If you are unsure about marking a task as complete or not, be sure to go back through the instructions and check that all the requests were completed in your task. If not, select “Stop Mapping” so you or another user can continue mapping at another time.
+- Thanks for mapping! \@username make sure to only select “Mark as completely mapped” if all of the features stated in the instructions have been traced. If not, select “Stop Mapping”. Hope to see you mapping again soon!
+- Hi \@username! Thank you for mapping! If you are unsure about marking a task as complete or not, be sure to go back through the instructions and check that all the requests were completed in your task. If not, select “Stop Mapping” so you or another user can continue mapping at another time.
 
 **Tag Features**
-- Thanks for mapping! @username Make sure to tag all your features with all the appropriate tags stated in the instructions. Great work!
-- Hi @username! Just a reminder to tag every feature you map with the appropriate label outlined in the instructions. For example (buildings=yes, highway=primary).
+- Thanks for mapping! \@username Make sure to tag all your features with all the appropriate tags stated in the instructions. Great work!
+- Hi \@username! Just a reminder to tag every feature you map with the appropriate label outlined in the instructions. For example (buildings=yes, highway=primary).
 
 **Mapping Non-buildings as Buildings**
-- Hi there @username! Thank you for mapping! We’ve noticed that you’ve been marking trees found in the task as buildings. We understand that satellite images can be confusing and unclear to navigate. In order to avoid confusion, we recommend looking for hard shadow edges (attached picture for example) in order to tell the difference from a tree or a building.
+- Hi there \@username! Thank you for mapping! We’ve noticed that you’ve been marking trees found in the task as buildings. We understand that satellite images can be confusing and unclear to navigate. In order to avoid confusion, we recommend looking for hard shadow edges (attached picture for example) in order to tell the difference from a tree or a building.
 
 #### Messages for Big Concerns 
 Occasionally the mistakes are a little more serious, which will necessitate more detailed instructions and technique-specific feedback.
 
 **Square Buildings**
-- Hi @username! Thanks for mapping! I noticed in this task that a majority of your buildings weren’t squared. Having every building mapped and squared ensures a more cohesive and accurate mapping of the area. If you could take the time to go through this task and square the buildings that would be great! You can do so either by pressing ‘Q’ after you click or tag a building, or by right-clicking on the building and clicking the square button. If you need help squaring buildings let me know and I’d be happy to lend a hand!
+- Hi \@username! Thanks for mapping! I noticed in this task that a majority of your buildings weren’t squared. Having every building mapped and squared ensures a more cohesive and accurate mapping of the area. If you could take the time to go through this task and square the buildings that would be great! You can do so either by pressing ‘Q’ after you click or tag a building, or by right-clicking on the building and clicking the square button. If you need help squaring buildings let me know and I’d be happy to lend a hand!
 
 **Mark as Complete**
-- Thanks for mapping @username! While validating this task, I noticed a lot of features hadn’t been mapped yet. Please make sure that all visible features in your task are accounted for before marking it as complete. If you are unsure, click “Stop Mapping” and another mapper can take a look at it at another time. 
+- Thanks for mapping \@username! While validating this task, I noticed a lot of features hadn’t been mapped yet. Please make sure that all visible features in your task are accounted for before marking it as complete. If you are unsure, click “Stop Mapping” and another mapper can take a look at it at another time.
 
 **Tag Features**
-- Hi @username! Thank you for taking the time to map! When going through this task there were many features that hadn’t been tagged. Make sure that every feature you map has the appropriate tag in order to ensure the highest quality results for the final product.
+- Hi \@username! Thank you for taking the time to map! When going through this task there were many features that hadn’t been tagged. Make sure that every feature you map has the appropriate tag in order to ensure the highest quality results for the final product.
 
 **General**
-- Thank you for taking the time to map @username! I noticed that there were some oversights made in the task that you mapped. Make sure to read and follow the instructions outlined in the task thoroughly. If you’re having trouble remembering how to properly map a feature, the OSM Tutorial can be found when mapping any task by clicking the “Help” button on the right-hand toolbar, and then the walkthrough button (see image below). We want to ensure that you can be a mapper who provides the utmost quality of mapping to the OSM Community. Thank you again!
+- Thank you for taking the time to map \@username! I noticed that there were some oversights made in the task that you mapped. Make sure to read and follow the instructions outlined in the task thoroughly. If you’re having trouble remembering how to properly map a feature, the OSM Tutorial can be found when mapping any task by clicking the “Help” button on the right-hand toolbar, and then the walkthrough button (see image below). We want to ensure that you can be a mapper who provides the utmost quality of mapping to the OSM Community. Thank you again!
 
 ## Dig Deeper 
 Refer to the information below to learn more about JOSM 2.

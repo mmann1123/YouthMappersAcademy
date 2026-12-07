@@ -14,6 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
+      pages: read
     steps:
     - uses: actions/checkout@v4
     
@@ -36,25 +37,19 @@ jobs:
       run: |
         pip install -r requirements.txt
 
-    # (optional) Cache your executed notebooks between runs
-    # if you have config:
-    # execute:
-    #   execute_notebooks: cache
-    - name: cache executed notebooks
-      uses: actions/cache@v4
-      with:
-        path: _build/.jupyter_cache
-        key: jupyter-book-cache-${{ hashFiles('requirements.txt') }}
+    - name: Configure GitHub Pages
+      id: pages
+      uses: actions/configure-pages@v5
 
     # Build the book
     - name: Build the book
       run: |
-        python .github/scripts/build_multilingual.py
+        python .github/scripts/build_multilingual.py --strict --base-url "${{ steps.pages.outputs.base_path }}"
         
     # Generate the sitemap from all built language directories
     - name: Generate sitemap
       run: |
-        python generate_site_map.py
+        python generate_site_map.py --site-url "${{ steps.pages.outputs.base_url }}"
 
     # Upload the book's HTML as an artifact
     - name: Upload pages artifact
