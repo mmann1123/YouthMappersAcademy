@@ -1,0 +1,37 @@
+.ym-language-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.ym-language-switcher[hidden] {
+  display: none;
+}
+
+.ym-language-switcher select {
+  border: 1px solid #6b7280;
+  border-radius: 0.3rem;
+  padding: 0.3rem 0.5rem;
+  background: #fff;
+  color: #1f2937;
+  font: inherit;
+}
+
+html.dark .ym-language-switcher,
+html.dark .ym-consent-link-wrap {
+  color: #e5e7eb;
+}
+
+html.dark .ym-language-switcher select {
+  background: #1f2937;
+  color: #f9fafb;
+}
+
+@media (max-width: 700px) {
+  .myst-top-nav-bar {
+    flex-wrap: wrap;
+  }
+}

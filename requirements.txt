@@ -1,4 +1,4 @@
-jupyter-book<2
-sphinx-intl
+jupyter-book>=2,<3
+PyYAML
 matplotlib
 numpy

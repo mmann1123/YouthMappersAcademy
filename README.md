@@ -16,7 +16,7 @@ To access the web book please go to [https://mmann1123.github.io/YouthMappersAca
 
 ## Build the book
 
-Install the dependencies:
+Install the dependencies in a Python environment:
 
 ```bash
 pip install -r requirements.txt
@@ -28,58 +28,67 @@ Build the English book and any available translations:
 python .github/scripts/build_multilingual.py --strict
 ```
 
-Open `_build/html/index.html`. Existing English URLs remain at the site root;
-French, Spanish and Brazilian Portuguese are published under `fr/`, `es/` and
-`pt-br/` when their catalogs exist. The language links open the same page in
-another language. A normal `jupyter-book build .` still builds English only.
+Serve the generated site locally (opening the HTML as a file will not resolve
+the site's absolute asset URLs):
+
+```bash
+python -m http.server 8000 --directory _build/html
+```
+
+Visit <http://localhost:8000/>. The book uses Jupyter Book 2 and its `myst.yml`
+configuration. French, Spanish and Brazilian Portuguese are published under
+`fr/`, `es/` and `pt-br/` when translations exist. The language links open the
+same page in another language.
+
+Jupyter Book 2 uses new page URLs; the build creates redirects from the old
+`.html` URLs, retaining query strings and fragments. GitHub Pages builds set
+the correct base path automatically. For a manual build hosted below a path,
+pass `--base-url /path` and serve the output at that path. The default local
+build uses the domain root.
+
+Some original page metadata contains only a year. Because Jupyter Book 2
+otherwise displays that as January 1, the build omits those imprecise dates
+from rendered pages while leaving the source files unchanged. Full dates are
+rendered normally. The legacy `update` and `updated` metadata fields remain
+in the source but are not displayed by Jupyter Book 2.
 
 ## Translating
 
-The English Markdown files remain the source of truth. Jupyter Book 1 uses
-Sphinx's [gettext internationalization](https://www.sphinx-doc.org/en/master/usage/advanced/intl.html):
-it extracts text from MyST Markdown into one `.pot` template per page, and
-translators edit corresponding `.po` catalogs. This retains Markdown source
-and lets translation tools track changed messages, but it does **not** accept
-an independently translated Markdown file as a translation automatically.
-Whole-file language directories would require a separate, custom build and
-change-tracking workflow.
+The English Markdown files at the repository root remain the source of truth.
+To translate a page, copy it into a language directory with the **same
+relative path and filename**, and edit the copy. For example:
 
-Generate or update the catalogs from the repository root:
-
-```bash
-jupyter-book build . --builder custom --custom-builder gettext --path-output _build/i18n -W --keep-going
-sphinx-intl update -p _build/i18n/_build/gettext -l fr -l es -l pt_BR
+```text
+intro.md                         # English
+languages/es/intro.md            # Spanish
+languages/fr/intro.md            # French
+languages/pr/intro.md            # Brazilian Portuguese
+languages/es/2-Mapping with ID Editor.md
 ```
 
-The separate output directory avoids sharing Sphinx's cached doctrees between
-the HTML and gettext builders. For a single language, specify only its `-l`
-option. The commands create or update files such as
-`locale/fr/LC_MESSAGES/intro.po` and
-`locale/es/LC_MESSAGES/1-The OSM Ecosystem.po`. Use `pt_BR`, not `pr`, for
-Brazilian Portuguese.
+Keep image and other relative links as they appear in the English file: each
+translated page is built in the same position as its English counterpart and
+uses the shared assets. Preserve MyST markup, labels, and cross-references.
+Some absolute links point to the English site and should be reviewed.
 
-Translate each `msgstr` in a `.po` file using a text editor, a PO editor, or a
-translation platform such as Weblate. Preserve MyST markup, links, roles, and
-placeholders. Review translations before contributing the `.po` files; do not
-commit generated `.mo` files. Sphinx compiles catalogs during the build.
-Untranslated or fuzzy messages fall back to English, so a partially translated
-page can contain both languages. Running extraction and `sphinx-intl update`
-again after English changes marks changed messages for review;
-it does not automatically translate them. Some existing absolute links point
-to the English site and should be reviewed during translation.
+The builder adds a language to the selector as soon as its directory contains
+at least one Markdown file. Pages without a translation fall back to English;
+the builder does not translate content or track changes to the English source.
+Check translated pages when the English originals change. `pr` is the directory
+name for Brazilian Portuguese; its site URL is `pt-br/` and its HTML language
+code is `pt-BR`. To add another language, add its directory name, display
+name, URL prefix and HTML language code to `LANGUAGES` in
+`.github/scripts/build_multilingual.py`.
+The v2 theme's built-in interface and the shared table-of-contents group names
+remain in English; translating Markdown pages does not translate the theme.
 
-The multilingual builder publishes a language as soon as it finds a `.po` file
-in its `locale/<language>/LC_MESSAGES/` directory, even if the catalog is
-incomplete. To add another language, add its Sphinx language code, display
-name and URL prefix to `LANGUAGES` in `.github/scripts/build_multilingual.py`.
 To check the translation workflow locally, run:
 
 ```bash
 python -m unittest discover -s tests
+node --test tests/test_language_switcher.js
 python .github/scripts/build_multilingual.py --strict
 ```
 
-Jupyter Book 2 uses a different MyST-based engine rather than Sphinx, and
-[multi-language content support is still being developed](https://github.com/jupyter-book/mystmd/issues/1879).
-Staying on version 1 allows the Academy to use the established Sphinx catalog
-workflow without coupling translation work to a book migration.
+The Spanish introduction is a starting example: its headings are translated,
+but its body still needs translation. Other Spanish pages fall back to English.
