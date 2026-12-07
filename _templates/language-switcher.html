@@ -1,0 +1,9 @@
+{% if i18n_languages is defined and i18n_languages|length > 1 %}
+<nav aria-label="Languages">
+  <strong>Languages</strong><br>
+  {% for item in i18n_languages %}
+  <a href="{{ content_root }}{% if i18n_current != 'en' %}../{% endif %}{{ item.prefix }}{{ pagename|urlencode }}.html"
+     lang="{{ item.code }}"{% if item.code == i18n_current %} aria-current="page"{% endif %}>{{ item.label }}</a>{% if not loop.last %} · {% endif %}
+  {% endfor %}
+</nav>
+{% endif %}
