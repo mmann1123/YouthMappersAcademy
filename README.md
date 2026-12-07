@@ -12,17 +12,44 @@ The Academy offers two learning tracks:
 
 These self-paced modules are designed not only to build practical skills but also to inspire critical thinking and community engagement around open geospatial data. Whether you’re contributing to humanitarian efforts, supporting research, or strengthening your local mapping chapter, the YouthMappers Academy is your gateway to impactful learning and meaningful action.
 
-To access the web book please go to [https://mmann1123.github.io/YouthMappersAcademy/](https://mmann1123.github.io/YouthMappersAcademy/)
+## Build locally
 
-Install jupyter-book, open you terminal and run:
-
-```bash
-pip install jupyter-book
-```
-
-
-To build the markdown book from the Jupyter Book source, run the following command:
+Install the requirements and build the book with Python 3.11 or later:
 
 ```bash
-jupyter-book build .
+pip install -r requirements.txt
+python .github/scripts/build_multilingual.py --strict
+python -m http.server 8000 --directory _build/html
 ```
+
+Open <http://localhost:8000/>. The build includes English and the available
+translations. Use the language selector to switch between versions of a page.
+
+## Edit and translate
+
+Lessons are Markdown files in `modules/en/`, with shared images and other
+files in `assets/`. Each language has its own directory and table of contents,
+such as `modules/es/toc.yml`. Paths in a TOC are relative to that directory.
+
+To translate a lesson:
+
+1. Copy the English Markdown file into the language directory and translate it.
+   The filename can change, but keep its leading ID (for example `1-` for
+   module 1, `0-` for the introduction, or `EX1` for the exercise).
+2. Update the corresponding entry in the language's `toc.yml`. Translate its
+   project title and group names as needed.
+3. Keep the lesson's numbering settings, translate its `title` and
+   `short_title`, and preserve its MyST markup and relative `../../assets/`
+   links.
+
+An untranslated page can be omitted from the language's TOC or included using
+an English path, such as `../en/2-Mapping with ID Editor.md`. A language is
+unavailable in the selector on pages omitted from its TOC. The Spanish
+introduction and first lesson are examples; their bodies still need translation.
+
+## Publishing
+
+The GitHub Pages workflow builds and publishes the book when `main` changes.
+For a manual deployment under a subpath, build with `--base-url /path` and
+run `python generate_site_map.py --site-url https://example.org/path/` after
+the build.

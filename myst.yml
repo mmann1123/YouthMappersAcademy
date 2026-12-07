@@ -1,0 +1,18 @@
+version: 1
+project:
+  title: YouthMappers Academy
+  github: https://github.com/youthmappers/YouthMappersAcademy-i18n
+  bibliography:
+    - references.bib
+  exclude:
+    - tests/**
+    - README.md
+    - AGENTS.md
+  toc:
+    - pattern: modules/en/*.md
+site:
+  template: book-theme
+  options:
+    logo: assets/site/YMlogo.png
+    style: assets/site/custom.css
+    folders: false
