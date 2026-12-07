@@ -1,5 +1,10 @@
 ---
+numbering:
+  headings:
+    enabled: true
+    enumerator: "8.%s"
 title: "Advanced JOSM Techniques & Validation"
+short_title: "8. Advanced JOSM Techniques & Validation"
 author: "YouthMappers Academy"
 date: "2024"
 update: "2026"
@@ -27,7 +32,7 @@ According to the [Missing Maps](https://missingmaps.org/), it is up to the valid
 ### Different Approaches to Validation 
 Mappers can approach validation in a number of ways. At the most basic level, there is the idea of fixing individual pieces of geometry (and their associated tags) as you encounter them on your mapping journey. You don’t set out to specifically “fix” certain issues with the map, you simply incorporate improvements as you simultaneously add new tags and features to your area of interest. In many ways, every mapper is (and indeed should be) thinking like a validator. 
 
-![alt text](Module8_Static/8.01.png)
+![alt text](../../assets/modules/8/8.01.png)
 
 You can also approach validation at the project level, which usually means participating in a coordinated effort focused on validating an entire project area according to a certain set of specifications (usually within a certain time frame). Projects on this scale are usually coordinated using platforms like the HOT or TeachOSM Tasking Managers. Validators usually need to have a minimum threshold of mapping experience to be part of these efforts. 
 
@@ -49,7 +54,7 @@ Hear what Grace has to share about her experiences working as a training coordin
 #### Validation Skills and Workflows 
 The preferred editor for validation in OpenStreetMap is JOSM. The wealth of geometry and tagging tools coupled with JOSM’s built-in validation tools makes it the ideal application for this type of work. 
 
-![alt text](Module8_Static/8.02.png)
+![alt text](../../assets/modules/8/8.02.png)
 
 In order to harness the power of JOSM for both mapping and validation, you will need to expand your repertoire of tools and plug-ins. For the purposes of this course, we will focus on a number of select tools and plug-ins that will increase your mapping efficiency and form a comprehensive toolkit for validation activities.
 
@@ -73,15 +78,15 @@ accurately.
 - Start JOSM
 - Click on the Preferences button
 
-![alt text](Module8_Static/8.03.png)
+![alt text](../../assets/modules/8/8.03.png)
 
 - Choose the Plug-ins option from the menu on the left
 
-![alt text](Module8_Static/8.04.png)
+![alt text](../../assets/modules/8/8.04.png)
 
 - To begin, search for Buildings. You will find a plug-in called ‘buildings_tools’. Click on the check box beside it.
 
-![alt text](Module8_Static/8.05.png)
+![alt text](../../assets/modules/8/8.05.png)
 
 - It is possible to install multiple plug-ins simultaneously, so search for and check off any additional plug-ins you would like to install, then click OK at the bottom of the screen.
 - The plug-ins you have selected will download. You will need to restart JOSM to finalize the download and installation of the plug-ins.
@@ -106,37 +111,37 @@ Some of the most common issues encountered are shared below. This list is adapte
 - Once your data has loaded, check to see if you have the Validation Window open in your right-hand panel.
 - If your Validation Window doesn’t automatically open, go to the Windows drop-down and click on Validation Results to launch it. 
 
-![alt text](Module8_Static/8.06.png)
+![alt text](../../assets/modules/8/8.06.png)
 
 - Click on the Validate Tool button in the Validation Window. The tool will run a check for a standard set of errors for the downloaded data. 
 
-![alt text](Module8_Static/8.07.png)
+![alt text](../../assets/modules/8/8.07.png)
 
 - A list of warnings or errors will be displayed (depending on the mapping errors in your area, the warnings will vary).
 
-![alt text](Module8_Static/8.08.png)
+![alt text](../../assets/modules/8/8.08.png)
 
 - Let’s look through these warnings/errors one by one. To navigate directly to a warning/error, right-click on it in the table of contents and select Zoom to Problem.
 
-![alt text](Module8_Static/8.09.png)
+![alt text](../../assets/modules/8/8.09.png)
 
 - In this instance, the road has been overdrawn and is glued to the corner node of a building.
 
 **To fix this error, the user must:**
 - Unglue the nodes and adjust the road to its proper position reconnecting it to the small residential access road.
 
-![alt text](Module8_Static/8.10.png)
+![alt text](../../assets/modules/8/8.10.png)
 
 **Let’s fix another problem.**
 - Let’s zoom to the overlapping buildings. In this instance, we will move the nodes to remove the overlap, and reflect the correct building footprint.
 
-![alt text](Module8_Static/8.11.png)
+![alt text](../../assets/modules/8/8.11.png)
 
 - Once the overlap has been corrected, make sure to re-square the building that you have edited and run the validation tool again to make sure that the warning/error has indeed been fixed.
 - Let’s tackle the untagged way next. Untagged ways are simply lines on the map. Without a proper tag, we have no indication as to whether this is a boundary, a river, a road, or something else entirely. 
 - In this instance, it’s obvious from the imagery that the way is a residential road, so let’s retag it as such and re-run the validation tool to make sure this is an acceptable edit. 
 
-![alt text](Module8_Static/8.12.png)
+![alt text](../../assets/modules/8/8.12.png)
 
 
 #### Important Considerations when Using the Built-in JOSM Validation Tool:
@@ -156,7 +161,7 @@ The most effective way to do this is to zoom in and systematically pan through y
 
 Starting in one corner, zoom in close enough to see the details and begin to pan through your area of interest. 
 
-![alt text](Module8_Static/8.13.png)
+![alt text](../../assets/modules/8/8.13.png)
 
 Typical issues identified during a manual/visual scan are:
 
@@ -182,7 +187,7 @@ There are many types of queries you can search here, and you can see details and
 - Buildings that fit these search criteria will be highlighted in red on your screen. 
 - To ‘square’ these buildings, click the ‘Q’ key on your keyboard and that will square all of their corners.
 
-![alt text](Module8_Static/8.14.png)
+![alt text](../../assets/modules/8/8.14.png)
 
 
 ```{warning}
@@ -202,7 +207,7 @@ In this example, on a visual scan, the validator notices three buildings that ap
 - Move the three selected buildings to their appropriate location
 - Save your data
 
-![alt text](Module8_Static/8.15.png)
+![alt text](../../assets/modules/8/8.15.png)
 
 #### Aligning Imagery 
 Encountering misaligned features is often a hint that new (and potentially misaligned imagery) imagery is being used for tracing. It is quite possible that the new imagery is in fact better referenced(geographically) than the original imagery, but, as a significant amount of mapping may have already occurred in the area, it is more appropriate to align the new imagery to the existing map features, rather than move all the map features to map the new imagery. Moving multiple continuously connected features such as roads, boundaries, or waterways en masse is incredibly disruptive to the map, and can often cause wide-ranging and significant errors. 
@@ -210,7 +215,7 @@ Encountering misaligned features is often a hint that new (and potentially misal
 - To re-align an imagery source with existing map features, right-click on the appropriate image source in the layer list, and select New Offset.
 - In the map window, use your left mouse button to click and grab the underlying image, and move it to the desired location (a location which is a best fit with the existing map features).
 
-![alt text](Module8_Static/8.16.png)
+![alt text](../../assets/modules/8/8.16.png)
 
 In this section, we looked at various tools, tricks, and plug-ins to enhance our mapping skills and overall productivity, but tools and tricks alone do not result in comprehensive validation. These approaches need to be used by thoughtful mappers with attention to detail and in a systematic way to assess and improve the quality of the contributions in OpenStreetMap. 
 
@@ -229,7 +234,7 @@ When working as a remote validator, especially on a Tasking Manager project, the
 - **Improper Tagging:** 
   - In the case of tagging, it is important to refer to specific task instructions for proper tagging requirements, as these may stem directly from coordination with local OSM chapters and local mapping on the ground. Often project managers request that buildings are tagged with the generic building=yes as opposed to building=house, but do not correct it if the information is from the local mapper.
 
-![alt text](Module8_Static/8.17.png)
+![alt text](../../assets/modules/8/8.17.png)
 
 Working on a validation project through the HOT Tasking Manager may be your first time participating in remote mapping in another location. The Missing Maps team has some advice to follow:
 - Recognize the different architectures and tagging protocols of various countries.
@@ -243,7 +248,7 @@ Working on a validation project through the HOT Tasking Manager may be your firs
 - Under the Any Project drop-down menu, choose Projects to Validate
 - If this is the first time that you have worked as a validator, be sure to select a project that is earmarked for Beginner Validators
 
-![alt text](Module8_Static/8.18.png)
+![alt text](../../assets/modules/8/8.18.png)
 
 - Choose a task based on your level of experience
 - Read through the task instructions carefully. If the Tasking Manager explicitly requests that roads are the focus of the task, then you should focus on adding and/or fixing any roads that you encounter. You should not spend time on buildings or any other features. Also make sure that you follow any tagging conventions specifically mentioned in the task instructions.
@@ -251,11 +256,11 @@ Working on a validation project through the HOT Tasking Manager may be your firs
 
 **2. Selecting a Square**
 
-![alt text](Module8_Static/8.19.png)
+![alt text](../../assets/modules/8/8.19.png)
 
 - Click on Contribute to move to the next informational window. As with most Tasking Manager projects, the more detailed, explicit instructions are found after you click on Contribute.
 
-![alt text](Module8_Static/8.20.png)
+![alt text](../../assets/modules/8/8.20.png)
 
 - You will notice the manager of this task has highlighted issues with imagery alignment and has given explicit instructions to address this⏤there are also specific instructions regarding buildings and their interactions with roads in the area. 
 
@@ -274,7 +279,7 @@ Once you have selected the square that you wish to validate, click on the Valida
 - You set the editor to JOSM at the bottom of the window (as it defaults to iD)
 - You have JOSM open on your computer
 
-![alt text](Module8_Static/8.21.png)
+![alt text](../../assets/modules/8/8.21.png)
 
 - Select the square you wish to validate and launch to JOSM. Data from the square you have selected should automatically open in JOSM.
 
@@ -289,14 +294,14 @@ Once you have finished working on your map square in JOSM, you will need to retu
 
 **- No:** The task is so poorly mapped that you do not have the time or the expertise to fix it. Select No and add comments on the issues you encountered.
 
-![alt text](Module8_Static/8.23.png)
+![alt text](../../assets/modules/8/8.23.png)
 
 If for any other reason you cannot complete validation on the square, simply click on Stop Validation to exit out of your chosen cell. The square will return to the queue for another mapper.
 
 ### When to Fix It and When to Pass It Back 
 Sometimes the degree of time, effort, and expertise required to finish or fix the work of another mapper is excessive. The threshold for this is unique to each participant. The team at Missing Maps has a nice decision tool to help new validators decide on when to persevere with a validation square, or when to kick it back to the original mapper (or someone more experienced).
 
-![alt text](Module8_Static/8.24.png)
+![alt text](../../assets/modules/8/8.24.png)
 
 ***Validation Decision Tree reproduced from the Missing Maps Validation Guide***
 
@@ -312,7 +317,7 @@ If you need to connect with the mappers who worked on the task ahead of you:
 - Click on their name to see their profile on the HOT Tasking Manager (their stats will give you a good idea of their mapping experience and level of activity)
 - If you wish to reach out to them one-on-one (rather than sending a public note in the comments section), click on the link to their OSM profile and send them a message
 
-![alt text](Module8_Static/8.25.png)
+![alt text](../../assets/modules/8/8.25.png)
 
 #### Validation for Project Management 
 Eventually, you may need to think about managing data quality from the perspective of a project manager. This is less about the management of individual pieces of geometry, and more about a holistic (but also strategic) approach to monitoring your project area, while potentially managing a team of remote mapping volunteers. The skills we’ve covered in this course, coupled with the project design and management techniques we will cover in Course 11: Planning a Field Project, will set you up for success in this endeavor.
@@ -325,13 +330,13 @@ The Hub members approach validation in two main ways:
 
 **1. Traditional Task Validation**
 
-![alt text](Module8_Static/8.26.png)
+![alt text](../../assets/modules/8/8.26.png)
 
 This is the systematic validation of “complete” cells in the Tasking Manager, which involves the checking and fixing of geometry and tags within those cells (and marking them as validated for the purpose of task completion). This can also potentially involve authoring both congratulatory and improvement notes to mappers within the Tasking Manager interface (although, the validator will typically fix the work in order to expedite task completion). This is the most traditional interpretation of the concept of “validation” within the Validation Hub, and we typically perform this type of validation for older “idle” (but not archived) tasks. Typically, an “idle” task would be two or more months old, but this is determined on a case-by-case basis.
 
 **2. Interactive Validation**
 
-![alt text](Module8_Static/8.27.png)
+![alt text](../../assets/modules/8/8.27.png)
 
 This type of validation is aimed at changing and/or improving mapping behavior and practices amongst mappers. As part of this role, the Hub validators act in a monitoring role during a time-bounded (active) task. The Hub will work in close coordination with the Project Manager (the person managing the mappers and/or project). Hub validators will regularly check the mappers' work and provide feedback and pointers (through both the OSM and the TM platforms) during the active mapping period, without actually editing the geometry/tags themselves. Once the time period for active mapping has ended, the Project Manager may take time to evaluate the mappers' work; the Hub validators will then be assigned the task for a more traditional, passive validation session.
 
@@ -342,7 +347,7 @@ In this context, the role of the validator is not to fix problematic edits, but 
 ### Communication is Key!
 #### Overview
 
-![alt text](Module8_Static/8.28.png)
+![alt text](../../assets/modules/8/8.28.png)
 
 It is of vital importance to be constructive and courteous to other mappers, especially when dealing with the delicate issue of their mapping quality. The team at the YouthMappers Validation Hub has plenty of experience with this and has developed extensive training, complete with a playbook, to make sure new members adopt a consistent approach to outreach and assistance.  
 
@@ -353,7 +358,7 @@ In many cases, our mappers do a good job, and we don’t need to change much (if
 Make sure to include \@theirusername so that the message is flagged for their attention.
 ```
 
-![alt text](Module8_Static/8.27.png)
+![alt text](../../assets/modules/8/8.27.png)
 
 Example messages include:
 - Hi \@username! Thank you for mapping! Keep up the good work!
@@ -502,4 +507,4 @@ The following competencies derived from both the Geospatial Technology Competenc
 ### Congratulations 
 Congratulations on completing Course 8: JOSM 2 - Advanced JOSM of the YouthMappers Academy series!
 
-![alt text](Module8_Static/8.30.png) -->
+![alt text](../../assets/modules/8/8.30.png) -->

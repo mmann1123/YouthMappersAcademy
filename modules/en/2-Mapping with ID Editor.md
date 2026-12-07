@@ -1,5 +1,10 @@
 ---
+numbering:
+  headings:
+    enabled: true
+    enumerator: "2.%s"
 title: "Mapping with ID Editor"
+short_title: "2. Mapping with ID Editor"
 author: "YouthMappers Academy"
 date: "2024"
 update: "2026"
@@ -37,24 +42,24 @@ iD Editor is a web-based editor used to create map data on openstreetmap.org. Or
 
 4. In order to begin the editing session, click on the **Edit** button in the top left-hand corner of the screen. For most new users, this launches iD directly. If you see a drop-down, choose **Edit with iD (in-browser editor).**
 
-![alt text](Module2_Static/2.1.gif)
+![alt text](../../assets/modules/2/2.1.gif)
 
 5. The map view will change from the basic vector-based map view (points, lines, areas) to the satellite view, and you should be prompted to take the built-in **Walkthrough**. If this is your first time mapping, it is strongly advised to work through this excellent interactive tutorial. (We will go through the basics of mapping in the next few steps, in any case).
 
-![alt text](Module2_Static/2.2.png)
+![alt text](../../assets/modules/2/2.2.png)
 
 6. Once you have completed the **Walkthrough** (or if you have clicked on the **Edit Now** option), you will see the live editing view within iD. While in the editing view, you will see satellite imagery behind any existing map features, as opposed to the standard map.
 
 7. If the option to complete the Walkthrough is not automatically offered on start-up, you can always find it under the **Help** section in the table of contents (the table of contents is to the right of the map window). The **Help** section is only visible after you have logged on and after you have entered editing mode.
 
 ## Navigating the Interface
-![alt text](Module2_Static/2.3.png)
+![alt text](../../assets/modules/2/2.3.png)
 
 1. **The Editing Toolbar:** This toolbar contains the three geometry types supported in OSM: point, line, and area.
-![alt text](Module2_Static/2.4.png)
+![alt text](../../assets/modules/2/2.4.png)
 
 2. **The Main Toolbar:** This toolbar contains the main navigation tools and settings.
-![alt text](Module2_Static/2.5.png)
+![alt text](../../assets/modules/2/2.5.png)
 *We will examine the advanced section of the toolbar in more detail as we progress through the module.*
 
 3. **Edit Features Window:** This window shows the tags associated with whichever object is selected on the map (the *selected* object will be highlighted and blinking). When you create a new feature, you will use this window to assign *tags* or identifying information to your map object. You can also edit existing tags using this window.
@@ -63,7 +68,7 @@ iD Editor is a web-based editor used to create map data on openstreetmap.org. Or
 
 Mapping is not about speed and volume. It’s about thoughtfulness and accuracy. **<u>You should never guess at detailed tags for features that you are unfamiliar with.underlined</u>** It is sufficient to mark something as a simple building or road, and leave the detail to another mapper, either one with direct local knowledge or someone who has had the opportunity to do fieldwork. A simple but correct tag is far superior to an incorrect guess. 
 
-![alt text](Module2_Static/2.6.png)
+![alt text](../../assets/modules/2/2.6.png)
 
 You won’t always encounter a blank slate when mapping in OpenStreetMap, and will often have to navigate around the work of other mappers. Sometimes this work will be of good quality and other times it won’t. It takes experience and confidence to engage with existing map contributions. We want to share an important note from the LearnOSM website about deleting and modifying others work:
 
@@ -156,7 +161,7 @@ The following competencies derived from both the Geospatial Technology Competenc
 
 Congratulations on completing **Course 2: Mapping with iD Editor**  of the YouthMappers Academy series! 
 
-![alt text](Module2_Static/2.7.gif)
+![alt text](../../assets/modules/2/2.7.gif)
 
 
  -->

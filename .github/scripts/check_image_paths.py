@@ -100,11 +100,7 @@ def main() -> int:
     total = 0
     for md in md_files:
         rel = md.relative_to(ROOT)
-        if len(rel.parts) >= 3 and rel.parts[0] == "languages":
-            reference_parent = (ROOT / Path(*rel.parts[2:])).parent
-        else:
-            reference_parent = md.parent
-        for dest, reason in check_file(md, reference_parent):
+        for dest, reason in check_file(md):
             # GitHub Actions annotation -> shows inline on the PR diff.
             print(f"::error file={rel}::Broken image ref '{dest}' -- {reason}")
             print(f"  {rel}: {dest}\n      -> {reason}")

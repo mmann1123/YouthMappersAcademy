@@ -1,5 +1,10 @@
 ---
+numbering:
+  headings:
+    enabled: true
+    enumerator: "13.%s"
 title: "Module 13: Introduction to 3D Data"
+short_title: "13. Introduction to 3D Data"
 author: "YouthMappers Academy"
 date: "2024"
 jupytext:
@@ -19,7 +24,7 @@ jupytext:
 
 Welcome to Module 13 of the YouthMappers Academy. This module explores three-dimensional (3D) geospatial data, covering data formats, standards, and a wide range of applications in development.
 
-![static/13.0_Img1.png](static/13.0_Img1.png) 
+![../../assets/modules/13/13.0_Img1.png](../../assets/modules/13/13.0_Img1.png)
 
  *Image source: Esri UK. (n.d.). 3D GIS overview [Image]. Esri UK. Retrieved February 5, 2025, from https://www.esriuk.com/en-gb/arcgis/3d-gis/overview*
 
@@ -28,7 +33,7 @@ You will learn how 3D data is collected through technologies like LiDAR, photogr
 
 3D geospatial data enhances decision-making, planning, and communication among development stakeholders, with critical applications in urban planning, disaster response, infrastructure management, and sustainability efforts aligned with the UN Sustainable Development Goals (SDGs).
 
-![static/fig2.png](static/fig2.png) 
+![../../assets/modules/13/fig2.png](../../assets/modules/13/fig2.png)
 
 *Image source: Cesium. (2020, June 1). Cesium OSM Buildings [Image]. Cesium. Retrieved February 5, 2025, from https://cesium.com/blog/2020/06/01/cesium-osm-buildings/*
 
@@ -73,11 +78,11 @@ Vector data represents specific locations and objects in 3D space. It includes:
 Points represent discrete locations in 3D space, defined by X (longitude), Y (latitude), and Z (height or elevation) coordinates. For example, points can indicate the location of a tree, a communication mast, or a sensor. In addition to spatial coordinates, they may include attributes such as the species of a tree, the model type of a sensor, or the ID number of a radio mast or antenna.
 
 
-![static/2D_Point.png](static/2D_Point.png) 
+![../../assets/modules/13/2D_Point.png](../../assets/modules/13/2D_Point.png)
 
 ***2D Image:** A 2D point represents a location on a flat surface, defined by its X and Y coordinates. It does not have depth, height, or any physical dimensions—only its position on the 2D plane is described. In this example, the location of the tree is specified in terms of where it stands on the ground, but no information is given about the tree’s height or other attributes. Source: Elodie Nix, 2024*
 
-![static/3D_Point.png](static/3D_Point.png) 
+![../../assets/modules/13/3D_Point.png](../../assets/modules/13/3D_Point.png)
 
 ***3D Image:** A 3D point represents a location in three-dimensional space, defined by its X, Y, and Z coordinates. In this example, the tree's exact location on the ground is combined with the added dimension of height, allowing us to understand both where the tree is and how tall it is, introducing depth to the spatial representation. Source: Elodie Nix, 2024*
 
@@ -85,11 +90,11 @@ Points represent discrete locations in 3D space, defined by X (longitude), Y (la
 
  Polylines represent continuous objects such as roads, rivers, or utility lines in 3D space. Unlike simple 2D lines, each vertex in a polyline can have a unique Z-value, allowing it to capture elevation changes along its path.
 
-![static/2D_Polyline.png](static/2D_Polyline.png) 
+![../../assets/modules/13/2D_Polyline.png](../../assets/modules/13/2D_Polyline.png)
 
 ***2D Caption:** A 2D polyline represents a hiking trail viewed from above, where only the X and Y coordinates (longitude and latitude) are displayed. The line shows the trail’s path on the horizontal plane but does not convey any information about elevation changes encountered during the hike. Source: Elodie Nix, 2024*
 
- ![static/3D_polyline.png](static/3D_polyline.png) 
+ ![../../assets/modules/13/3D_polyline.png](../../assets/modules/13/3D_polyline.png)
 
  ***3D caption:** A 3D polyline displays the hiking trail with elevation data included, represented by the Z-coordinate. In this visualization, the trail not only shows its path on the horizontal plane (X and Y coordinates) but also illustrates how elevation changes throughout the hike. Each vertex of the polyline can hold a different elevation, providing a more accurate representation of the trail’s vertical profile as it ascends and descends over the terrain.*
 
@@ -99,11 +104,11 @@ Points represent discrete locations in 3D space, defined by X (longitude), Y (la
 
 Polygons with height data are often referred to as "Extruded 2D Data" or "2.5D Data" because they are essentially 2D polygons with an associated height value, rather than fully detailed 3D models. This type of representation is commonly used for simple 3D features, such as buildings in a city model.
 
-![static/2D_Polygon.png](static/2D_Polygon.png) 
+![../../assets/modules/13/2D_Polygon.png](../../assets/modules/13/2D_Polygon.png)
 
 ***2D Caption:** A 2D building footprint represents the outline of a building on a flat surface, using only X and Y coordinates. These footprints show building locations and shapes but do not provide any information about their height or vertical dimensions.*
 
-![static/3D_Polygon.png](static/3D_Polygon.png) 
+![../../assets/modules/13/3D_Polygon.png](../../assets/modules/13/3D_Polygon.png)
 
 ***3D Caption:** A 3D extruded building extends the footprints vertically by incorporating a Z-coordinate to represent building height. This provides a more realistic view, showing not only the location of the buildings but also their height and volume, offering a better sense of scale and structure in the urban landscape. Source: Elodie Nix, 2024*
 
@@ -131,7 +136,7 @@ A TIN represents surfaces using non-uniformly spaced points connected by triangl
 
 TINs are particularly useful for modeling terrain with varying resolutions, as they allow greater detail in areas with complex elevation changes while using fewer data points in flatter areas. This makes them an effective tool for topographic analysis, hydrological modeling, and 3D surface visualization.
 
-![static/TIN.jpg](static/TIN.jpg) 
+![../../assets/modules/13/TIN.jpg](../../assets/modules/13/TIN.jpg)
 
 *Attribution: By AlpSInnsbruck - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=35634426*
 
@@ -144,7 +149,7 @@ TINs are particularly useful for modeling terrain with varying resolutions, as t
 
 Mesh models can be highly detailed, making them useful for applications such as urban planning, simulations, and geospatial visualization. They are commonly used in 3D mapping software, game engines, and virtual reality environments to create realistic and interactive representations of geographic spaces.
 
-![static/Cesium_Mesh.png](static/Cesium_Mesh.png) 
+![../../assets/modules/13/Cesium_Mesh.png](../../assets/modules/13/Cesium_Mesh.png)
 
 ***Image caption:** Screenshot of the Cesium Ion Story interface displaying a 3D mesh model layer of a city section, showcasing detailed urban terrain visualization and geospatial analysis.*
 
@@ -154,7 +159,7 @@ Mesh models can be highly detailed, making them useful for applications such as 
 
 Point clouds are widely used in geospatial analysis, construction, and environmental modeling, as they provide highly accurate representations of real-world structures and landscapes.
 
-![static/pointcloud.png](static/pointcloud.png)
+![../../assets/modules/13/pointcloud.png](../../assets/modules/13/pointcloud.png)
 
 ***Image caption:** 3D point cloud depicting the terrain and landscape*. 
 
@@ -183,7 +188,7 @@ These standards are crucial for data sharing, reducing redundancy, and ensuring 
 
 Originally developed by Cesium in 2015 to facilitate streaming heterogeneous 3D geospatial datasets, 3D Tiles was later adopted as a community standard by the [Open Geospatial Consortium (OGC)](https://www.ogc.org/) in 2019.
 
-![static/3dtile.png](static/3dtile.png)
+![../../assets/modules/13/3dtile.png](../../assets/modules/13/3dtile.png)
 
 ```{admonition} In Focus: Combining 3D Tiles and OSM
 
@@ -223,7 +228,7 @@ Each type of 3D GIS data serves specific purposes and applications, ranging from
 
 - **Enhanced Visualization:** 3D models help communicate plans to the public, making complex planning projects more accessible to non-experts. Displaying building heights and density helps assess skyline changes and the impact of new developments on sightlines.
 
-![static/nyc_3dmodel.jpg](static/nyc_3dmodel.jpg)
+![../../assets/modules/13/nyc_3dmodel.jpg](../../assets/modules/13/nyc_3dmodel.jpg)
 ***Citation:** Department of City Planning. (2018). NYC 3D model by community district. NYC.gov. https://www.nyc.gov/site/planning/data-maps/open-data/dwn-nyc-3d-model-download.page*
 
 ***Image Caption:** The 3D model includes data of every building in New York City as of 2014, based on an aerial survey conducted by the Department of Information Technology and Telecommunications (DoITT).*
@@ -307,13 +312,13 @@ This video explains how LiDAR measures distances and creates accurate 3D maps us
 
 InSAR is a remote sensing technique that uses radar signals to detect ground surface deformations with high precision. By comparing radar images captured at different times, InSAR reveals subtle changes such as land subsidence, tectonic shifts, or volcanic activity, making it invaluable for geophysical monitoring, disaster management, and infrastructure assessment.
 
-![static/insar.gif](static/insar.gif)
+![../../assets/modules/13/insar.gif](../../assets/modules/13/insar.gif)
 
 ***Image Source:** [U.S. Geological Survey](https://www.usgs.gov/programs/VHP/insar-satellite-based-technique-captures-overall-deformation-picture)*
 
 ***Caption:** A satellite collects data during multiple passes over an area, with at least two passes required to generate InSAR images that reveal changes in ground elevation.*
 
-![static/insar2.png](static/insar2.png)
+![../../assets/modules/13/insar2.png](../../assets/modules/13/insar2.png)
 
 ***Image Source:** [NASA Jet Propulsion Laboratory](https://nisar.jpl.nasa.gov/mission/get-to-know-sar/interferometry/)*
 
@@ -363,7 +368,7 @@ Leveling Instruments: Measure height differences, essential for topographic mapp
 - **Topographic Mapping:** Creating detailed maps of parks, campuses, or small regions.
 - **Boundary Surveys:** Accurately marking property lines.
 
-![alt text](static/13.111.jpeg)
+![alt text](../../assets/modules/13/13.111.jpeg)
 
 *Image Source: Geotech3D*
 Caption: A precise GPS-based land surveying setup, including a GNSS receiver and tripod, used for accurate geospatial data collection in construction or topographical mapping projects. The equipment captures satellite signals to determine exact ground coordinates.
@@ -435,7 +440,7 @@ Here is a guide on how to apply the OSM data model for 3D data: [**3D Tagging in
 - - [`building=*`](https://wiki.openstreetmap.org/wiki/Key:building): Indicates the type of building (e.g., residential, commercial, industrial).
 
 
-```{figure} static/key1.png
+```{figure} ../../assets/modules/13/key1.png
 ---
 name: list of building keys from OSMWiki
 width: 75%
@@ -445,7 +450,7 @@ align: center
 
 - [`building:part=*`](https://wiki.openstreetmap.org/wiki/Key:building:part): Used for parts of a building with different attributes (e.g., varying heights or roof shapes).
  
-```{figure} static/height_final-06.png
+```{figure} ../../assets/modules/13/height_final-06.png
 ---
 name: Building part tag
 width: 50%
@@ -457,7 +462,7 @@ align: center
 
 - [`height=*`](https://wiki.openstreetmap.org/wiki/Key:height): The absolute height of the building or building part in meters, measured from the terrain to the highest point of the roof (excluding antennas or equipment).  
  
-```{figure} static/height_final-01.png
+```{figure} ../../assets/modules/13/height_final-01.png
 ---
 name: Tagging the height of a building or a building height
 width: 50%
@@ -470,7 +475,7 @@ align: center
 - [`building:levels=*`](https://wiki.openstreetmap.org/wiki/Key:building:levels): The number of above-ground floors in the building.  
 
 
-```{figure} static/height_final-07.png
+```{figure} ../../assets/modules/13/height_final-07.png
 ---
 name: The number of above-ground floors in the building
 width: 50%
@@ -482,7 +487,7 @@ align: center
 
 - [`building:levels:underground=*`](https://wiki.openstreetmap.org/wiki/Key:building:levels:underground): The number of underground floors in the building.
 
-```{figure} static/carpark.png
+```{figure} ../../assets/modules/13/carpark.png
 ---
 name: Underground parking garage illustrates how to properly tag underground floors of a building
 width: 50%
@@ -499,7 +504,7 @@ align: center
 
 - [`roof:shape=*`](https://wiki.openstreetmap.org/wiki/Key:roof:shape): The shape of the roof (e.g., flat, gabled, hipped).  
 
-```{figure} static/roofshape.png
+```{figure} ../../assets/modules/13/roofshape.png
 ---
 name: Different types of roofs with their associated OSM tag
 width: 50%
@@ -509,7 +514,7 @@ align: center
 
 - [`roof:material=*`](https://wiki.openstreetmap.org/wiki/Key:roof:material): The material of the roof (e.g., tiles, metal).  
 
-```{figure} static/roof_mat.png
+```{figure} ../../assets/modules/13/roof_mat.png
 ---
 name: Different types of roof materials
 width: 50%
@@ -519,7 +524,7 @@ align: center
 
 - [`roof:colour=*`](https://wiki.openstreetmap.org/wiki/Key:roof:colour): The color of the roof, specified in hexadecimal codes (e.g., `#FFFFFF` for white) or basic color names (e.g., white, red).  
 
-```{figure} static/height_final-08.png
+```{figure} ../../assets/modules/13/height_final-08.png
 ---
 name: Different types of roof colors
 width: 50%
@@ -533,7 +538,7 @@ align: center
 
 - [`building:material=*`](https://wiki.openstreetmap.org/wiki/Key:building:material): The primary building material (e.g., brick, concrete, wood).  
 
-```{figure} static/height_final-08.png
+```{figure} ../../assets/modules/13/height_final-08.png
 ---
 name: Different types of building materials
 width: 50%
@@ -543,7 +548,7 @@ align: center
 
 - [`building:colour=*`](https://wiki.openstreetmap.org/wiki/Key:building:colour): The primary color of the building.
 
-```{figure} static/buliding_color.png
+```{figure} ../../assets/modules/13/buliding_color.png
 ---
 name: Different building colours
 width: 50%
@@ -555,7 +560,7 @@ align: center
 
 - **3D Image**: Displays a 3D-rendered building with height, levels, roof shape, and materials accurately represented. 
 
-```{figure} static/3d_bldg_tags.png
+```{figure} ../../assets/modules/13/3d_bldg_tags.png
 ---
 name: 3D-rendered building
 width: 50%
@@ -564,7 +569,7 @@ align: center
 ```
 - **2D Image**: Shows a 2D building footprint with the tags `building=yes` and `roof:colour=*` only, as these are the primary attributes visible from satellite imagery.  
 
-```{figure} static/2d_bldg_tag.png
+```{figure} ../../assets/modules/13/2d_bldg_tag.png
 ---
 name: 2D building footprint
 width: 50%

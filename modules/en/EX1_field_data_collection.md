@@ -59,20 +59,20 @@ Let’s take a look at the individual elements of the workflow above, starting w
 ## FieldPapers
 FieldPapers is a web-based tool that allows you to create a printable map atlas using OpenStreetMap (OSM) as your basemap. It provides an easy, low-tech solution for collecting data in the field without requiring handheld devices or complex server setups.
 
-![static/fp1.png](static/fp1.png)
+![../../assets/shared/fp1.png](../../assets/shared/fp1.png)
 
 **The FieldPapers workflow is simple:**
 
 - Visit [fieldpapers.org](https://fieldpapers.org), create an account, and click on ‘Make yourself an atlas’. Navigate to, and delineate your study area, choosing the scale and number of pages for your atlas. 
 
-![static/fp2.png](static/fp2.png)
+![../../assets/shared/fp2.png](../../assets/shared/fp2.png)
 
-![static/fp3.png](static/fp3.png)
+![../../assets/shared/fp3.png](../../assets/shared/fp3.png)
 
 - Print the map.
 - Go into the field and sketch observations directly on the printed map (e.g., building heights, roof shapes).
 
-![static/3D_FieldPapers.png](static/3D_FieldPapers.png)
+![../../assets/shared/3D_FieldPapers.png](../../assets/shared/3D_FieldPapers.png)
 ***Image Caption:** Example of a FieldPapers printout used to capture building characteristics in the field for 3D GIS data collection. Key features noted include building height, roof shape, roof material, and the number of building levels. This data is later uploaded to OpenStreetMap (OSM) for 3D modeling and urban analysis.*
 
 - **Back at your workspace, you can:**
@@ -117,7 +117,7 @@ Requirements to get started with Vespucci:
 - An OSM account.
 
 ### Key Vespucci Tools
-![static/tools.png](static/tools.png)
+![../../assets/shared/tools.png](../../assets/shared/tools.png)
 
 ### Vespucci Workflow for Field Mapping
 The map you see in this application is taken from the latest version of OSM. Before heading into the field, review your Area of Interest (AoI) in OSM. Determine if you need a preliminary mapathon to add any missing features. With your study area or Area of Interest (AoI) identified and any preliminary mapping complete, it’s time to download the data needed for your field work.  
@@ -125,7 +125,7 @@ The map you see in this application is taken from the latest version of OSM. Bef
 - Vespucci makes it very easy to get the needed data. **Zoom to your AoI** using Vespucci's zoom tools or gestures.
 - **Download OSM data** by selecting the Transfer icon and choosing ‘Download current view.’ This will download the current features from OSM to your device. Downloaded features will be highlighted differently from non-downloaded data.
 
-```{figure} static/v1.png
+```{figure} ../../assets/shared/v1.png
 ---
 name: Downloaded data is highlighted red
 width: 60%
@@ -136,7 +136,7 @@ align: center
 
 By default, editing is locked when you open Vespucci.  In the upper left corner you’ll see the lock icon.  This Indicates the data is locked and cannot be edited.  Tapping this icon you can toggle between locked and unlocked mode. While in unlocked mode, you can edit the downloaded data. 
 
-```{figure} static/v2.png
+```{figure} ../../assets/shared/v2.png
 ---
 name: Downloaded but locked
 width: 60%
@@ -144,7 +144,7 @@ align: center
 ---
 ```
  
-```{figure} static/v4.png
+```{figure} ../../assets/shared/v4.png
 ---
 name: Downloaded now unlocked
 width: 60%
@@ -153,7 +153,7 @@ align: center
 ```
 When you have enabled unlock mode, you can now select any downloaded feature by tapping the orange area around it to begin editing.  
 
-```{figure} static/v5.png
+```{figure} ../../assets/shared/v5.png
 ---
 name: Feature selected
 width: 60%
@@ -167,7 +167,7 @@ The editor offers several tabs. You can navigate across the tabs by swiping left
 
 - **Presets Tab:** Displays OSM presets for the selected object. 
 
-```{figure} static/preset.png
+```{figure} ../../assets/shared/preset.png
 ---
 name: Present types for selected objects
 width: 40%
@@ -176,7 +176,7 @@ align: center
 ```
 - **Properties Tab (default):** A simplified view showing key-value pairs for the selected feature. This preset driven display shows the description rather than the raw keys.
 
-```{figure} static/properties.png
+```{figure} ../../assets/shared/properties.png
 ---
 name: Properties table
 width: 40%
@@ -185,7 +185,7 @@ align: center
 ```
 - **Details Tab:** Shows the raw key-value attributes for advanced editing.
 
-```{figure} static/details.png
+```{figure} ../../assets/shared/details.png
 ---
 name: Details table
 width: 40%
@@ -194,7 +194,7 @@ align: center
 ```
 - **Relations Tab:** Displays any relations the selected feature is part of.
 
-```{figure} static/relations.png
+```{figure} ../../assets/shared/relations.png
 ---
 name: Relations table
 width: 40%
@@ -216,7 +216,7 @@ Once your edits are complete, tap the check mark icon in the upper-left corner t
 
 After making several edits, return to the main screen. You’ll see a number above the transfer icon indicating the total number of edits made. Tap the transfer icon to begin the upload process to OSM.
 
-```{figure} static/v0.png
+```{figure} ../../assets/shared/v0.png
 ---
 name: Transfer icon
 width: 60%
@@ -268,7 +268,7 @@ Select a building that you know well by tapping on it.
 16. Tap the arrow in the upper left corner of the screen.  This will take you back to the main page for the app.  You’ll now see the transfer icon with a bubble and number.  This number indicates the total number of edits you have made and are ready to be uploaded to OSM.
 
  
-```{figure} static/v0.png
+```{figure} ../../assets/shared/v0.png
 ---
 name: Transfer icon2
 width: 60%

@@ -1,5 +1,10 @@
 ---
+numbering:
+  headings:
+    enabled: true
+    enumerator: "10.%s"
 title: "Gender Dimensions"
+short_title: "10. Gender Dimensions"
 author: "YouthMappers Academy"
 date: "2024"
 update: "2026"
@@ -35,7 +40,7 @@ In addition, women are typically underrepresented in the technology workforce, i
 
 In 2020, YouthMappers launched the [Everywhere She Maps](https://www.youthmappers.org/everywhereshemaps) program to increase women’s participation and support women mappers within the YouthMappers network. Our aim is to strengthen the inclusiveness of the geospatial community to ensure women’s perspectives are represented in datasets, including OSM, apps, mapping platforms, and more. We founded Everywhere She Maps based on the pillars listed here because we know from experience that everywhere women map, security improves, lives are saved, power is generated, prosperity rises, and innovation happens. 
 
-![alt text](Module10_Static/10.0.png)
+![alt text](../../assets/modules/10/10.0.png)
 
 Everywhere She Maps enables programs that benefit all YouthMappers, including women but also gender non-conforming students and men. 
 
@@ -48,7 +53,7 @@ YouthMappers Blogspot: If You Can’t See It, You Can’t Be It
 
 ### Start with Inclusive Language
 
-```{image} Module10_Static/10.01.jpg
+```{image} ../../assets/modules/10/10.01.jpg
 :alt: alt text
 :width: 100px
 ```
@@ -109,7 +114,7 @@ You may know of the acronym “LGBTQI+” (or something similar). You might be v
 
 **“Transgender”** is an umbrella term that refers to all people whose gender identity (a person’s deeply felt internal and individual experience of gender-based on societal expectations) differs from their biological sex (chromosomal, hormonal, and anatomical characteristics used to classify an individual as female, male, or intersex). The best way to explain this is through an example. Let’s say a baby is born and the doctor looks at the baby’s body and says, “It’s a girl.” In this case, we say the individual was “assigned female at birth”. However, as that baby grows into an infant, child, adolescent, and adult, they realize that even though they might have female-typical body parts on the outside, on the inside they identify as a man⏤and that their thoughts, emotions, and feelings are those of a man. This is an example of a transgender man. Sometimes transgender people take steps to align their external appearance with their gender identity. Note that “cisgender” refers to a person whose gender identity is the same as their sex assigned at birth (i.e., not a transgender person).   
 
-![alt text](Module10_Static/10.02.png)
+![alt text](../../assets/modules/10/10.02.png)
 
 **“Queer”** is an umbrella term used by some people to refer to identities within the broad spectrum of sexual orientations and gender identities and expressions that are considered outside of the mainstream, typically meaning non-heterosexual and/or not cisgender. Historically the term was used as a slur against LGBT people, but it has been reclaimed by the LGBTQI+ community. However, some people may still find the term offensive. “Queer” now has particular relevance for individuals who reject binary definitions of male/female, gay/straight, masculine/feminine, and any other type of identity label (usually related to sexual and gender identity).
 
@@ -122,10 +127,10 @@ In the following activity, you will learn the definitions of several key inclusi
 
 **Instructions:** Read the definition within each of the orange boxes, then drag and drop each definition into the box with the matching term. Once you have assigned all of the definitions to their correct terms, see below for the correct answers.
 
-![alt text](Module10_Static/10.03.png)
+![alt text](../../assets/modules/10/10.03.png)
 
 **Correct Answers:**
-![alt text](Module10_Static/10.04.png)
+![alt text](../../assets/modules/10/10.04.png)
 
 ### Addressing Non-Inclusive or Offensive Language 
 #### Overview 
@@ -133,7 +138,7 @@ When you hear someone else use language that is not inclusive or offensive, it�
 
 This can be difficult and uncomfortable to do, especially if the other person is an authority figure, like a professor, or someone who you don’t want to upset, like a friend or family member.  It’s important to consider the other person’s authority over you and if they will potentially punish or penalize you for addressing their language. You are not obligated to speak up, especially if your job or academic security, or personal safety could be at risk as a result. 
 
-![alt text](Module10_Static/10.05.png)
+![alt text](../../assets/modules/10/10.05.png)
 
 If you don’t feel comfortable using any of the options above, you can also redirect the conversation by changing the subject or finding a reason to excuse yourself from the conversation. 
 
@@ -144,7 +149,7 @@ To learn more about recognizing and responding to bias and discrimination in com
 #### Language is Dynamic 
 All languages⏤not just words related to gender⏤constantly evolve and change. Words like “emoji” and “blog” were probably not commonly used when you were born, but they have become a normal part of our everyday lives. Similarly, gender-related words change over time when there are shifts in what language is considered inclusive. Therefore, it’s important to keep an open mind and always be willing to learn and adapt. And most importantly, remember we are all learning to be more inclusive together!
 
-```{image} Module10_Static/10.06.png
+```{image} ../../assets/modules/10/10.06.png
 :alt: alt text
 :width: 100px
 ```
@@ -175,7 +180,7 @@ It’s important to respect people’s preferences for their pronouns, because i
 **How Can I Know Someone Else’s Gender Identity or Preferred Pronouns?**
 A lot of gender terms have to do with people’s personal identities. Pause for a moment and think about all the identities you apply to yourself. These might include your nationality, your place in your family, your role as a student, and even your membership in YouthMappers. It would be impossible for a stranger to accurately guess all of your identities just from looking at you, right? Well, the same goes for gender identity. 
 
-```{image} Module10_Static/10.07.png
+```{image} ../../assets/modules/10/10.07.png
 :alt: alt text
 :width: 100px
 
@@ -246,7 +251,7 @@ India has many patrilocal communities, where married couples traditionally resid
 
 **Gender Categories**
 
-![alt text](Module10_Static/10.08.jpg)
+![alt text](../../assets/modules/10/10.08.jpg)
 
 While many cultures rely on binary gender categories (man and woman), quite a few also historically have had a third gender category. Examples include the “two-spirit” in many Native American cultures, the hijra in South Asia, and the Oman xanith. Some societies have even more genders. For example, the Bugis of Indonesia recognizes five different genders. ([Yale Human Relations Area Files](https://hraf.yale.edu/ehc/summaries/gender))
 
@@ -257,7 +262,7 @@ Today in the U.S., pink is strongly associated with girls, and blue is strongly 
 
 **Women in Computer Science**
 
-![alt text](Module10_Static/10.09.png)
+![alt text](../../assets/modules/10/10.09.png)
 
 Would it surprise you to know many of the first computer scientists were women? You wouldn’t be alone, since this field is now dominated by men. Two men designed the first computer during the Second World War, and they hired a team of skilled women mathematicians to compute weapons trajectories using the machine. These six women successfully designed a way to program the computer and laid the groundwork for modern coding, and yet, unlike the men, they received no credit or recognition for their work until recently. Because computer programming was initially considered a low-skill, low-level profession on par with typing or filing, organizations hired women to do the work. Rear Admiral Dr. Grace Hopper, a woman, invented the first computer language compiler, which allows programmers to write software in human-like language. ([History](https://www.history.com/articles/coding-used-to-be-a-womans-job-so-it-was-paid-less-and-undervalued))
 
@@ -295,22 +300,22 @@ In the online course “Understanding Gender Equity”, Catalyst, a leading non-
 
 **Take a look at some key data points that illustrate the effects of gender discrimination in the workplace:**
 
-![alt text](Module10_Static/10.10.png)
+![alt text](../../assets/modules/10/10.10.png)
 
 “As of 2020, around 47% of women globally participated in the labor force, compared to 74% of men.” ([UNESCO](https://www.unesco.org/reports/science/2021/en)) 
 
-![alt text](Module10_Static/10.11.png)
+![alt text](../../assets/modules/10/10.11.png)
 
 
 “Women also only make up less than a third (31%) of senior roles⏤and this is the highest proportion of women in leadership ever recorded.” ([UNESCO](https://www.unesco.org/reports/science/2021/en)) In other words, for every 100 senior leaders in the workplace, only 31 are women.
 
-![alt text](Module10_Static/10.12.png)
+![alt text](../../assets/modules/10/10.12.png)
 
 Globally, for every \$100 USD men earn, women earn only \$68.60. ([World Economic Forum](https://www.weforum.org/publications/gender-gap-2020-report-100-years-pay-equality/digest/))
 
-![alt text](Module10_Static/10.13.png)
+![alt text](../../assets/modules/10/10.13.png)
 
-![alt text](Module10_Static/10.14.png)
+![alt text](../../assets/modules/10/10.14.png)
 
 **Field Work:**
 
@@ -334,7 +339,7 @@ Of course, none of these are valid reasons for excluding women from field work o
 ### Gender Bias and Discrimination at School 
 Gender inequality at school begins at the primary level and continues throughout a student’s academic career. However, there is some good news⏤over the last 25 years, both girls’ and boys’ access to education around the world has risen. Despite these gains, “by 2030, some 880 million children will not be on track to develop the skills they need to succeed in the workforce”. ([UNICEF](https://www.unicef.org/media/84046/file/Reimagining-girls-education-through-stem-2020.pdf)) In particular, girls and women are significantly underrepresented in studying STEM (Science, Technology, Engineering, and Math) subjects in large part due to “unequal gender norms that tell us that girls are not cut out for subjects that require problem-solving and an inquisitive mind”. ([UNICEF](https://www.unicef.org/media/84046/file/Reimagining-girls-education-through-stem-2020.pdf)) Due to these biased gender norms, girls often have a significantly lower sense of self-confidence related to STEM subjects than boys do. 
 
-![alt text](Module10_Static/10.15.png)
+![alt text](../../assets/modules/10/10.15.png)
 
 Teachers have significant influence over whether girls believe they can perform as well as boys in subjects such as mathematics and science. Numerous studies and programs have shown that teachers often believe their boy students are more capable in STEM subjects than their girl students. This bias is usually unintentional, and often teachers aren’t even aware of the subtle messages they send about girls’ capacity to succeed in STEM. More and more organizations and countries are offering gender-responsive teacher trainings to help teachers recognize their own biases and create STEM classrooms that are more welcoming and supportive of girls. ([UNICEF](https://www.unicef.org/media/84046/file/Reimagining-girls-education-through-stem-2020.pdf))  
 
@@ -365,7 +370,7 @@ The video and image specifically reference the leaky pipeline for women who work
 Some criticize the leaky pipeline metaphor because they think it puts too much blame on individual women who leave their careers and doesn’t acknowledge that these women still often have incredible careers in other fields or are highly fulfilled by their choice to be a full-time caregiver. ([Frontiers in Psychology](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00037/full)) Many of these critiques are valid, and no metaphor can be perfect, but we think the leaky pipeline is still a useful concept to demonstrate the barriers women face to advancing in their careers.
 
 ### Case Study 
-```{image} Module10_Static/10.16.png
+```{image} ../../assets/modules/10/10.16.png
 :alt: alt text
 :width: 100px
 ```
@@ -452,7 +457,7 @@ Equality is “treating everyone the same way, often while assuming that everyon
 
 Equity is “working toward fair outcomes for people or groups by treating them in ways that address their unique advantages or barriers. Gender equity takes into account the real-world differences in ensuring fair access to those opportunities.”
 
-![alt text](Module10_Static/10.17.png)
+![alt text](../../assets/modules/10/10.17.png)
 
 *Illustration by Angus Maguire.*
 
@@ -481,7 +486,7 @@ If you do find something that works well for your chapter, please share it with 
 **Within Your Chapter**
 The most important first step your chapter can take to be more inclusive of women and gender-nonconforming people is to understand the current situation and any barriers that currently exist. Create space and time for chapter members to speak about any barriers they face to participating in your chapter’s activities. You may want or need to create space for women and gender-nonconforming people in your chapter to meet without men present if they don’t feel comfortable speaking openly about the challenges they face. If that is the case, be sure that one of the participants in the discussion takes notes and summarizes the challenges that women and gender-nonconforming people in your chapter face while keeping specific quotes and thoughts anonymous. If you want to enable complete anonymity, consider creating a survey that chapter members can complete without sharing their identities. 
 
-```{image} Module10_Static/10.18.png
+```{image} ../../assets/modules/10/10.18.png
 :alt: alt text
 :width: 100px
 
@@ -501,7 +506,7 @@ For more information on planning and facilitating inclusive group discussions on
 **Within Your Community**
 You can also seek to identify and understand challenges that women, gender-nonconforming people, and girls in your broader community face. 
 
-```{image} Module10_Static/10.19.png
+```{image} ../../assets/modules/10/10.19.png
 :alt: alt text
 :width: 100px
 
@@ -524,7 +529,7 @@ The specific ideas your chapter generates should be the direct result of your le
 
 1. **Accessibility**
 
-```{image} Module10_Static/10.20.png
+```{image} ../../assets/modules/10/10.20.png
 :alt: alt text
 :width: 100px
 
@@ -537,7 +542,7 @@ Ensure the days, times, and locations of your YouthMappers chapter meetings and 
 
 2. **Recruitment Strategies**
 
-```{image} Module10_Static/10.21.png
+```{image} ../../assets/modules/10/10.21.png
 :alt: alt text
 :width: 100px
 
@@ -549,7 +554,7 @@ Examine your recruitment strategies. Ask yourselves:
 
 3. **Topics**
 
-```{image} Module10_Static/10.23.png
+```{image} ../../assets/modules/10/10.23.png
 :alt: alt text
 :width: 100px
 
@@ -571,7 +576,7 @@ Your chapter can generate exciting ideas and solutions using a variety of method
 
 #### Phase 3: Test Your Ideas and Learn 
 
-```{image} Module10_Static/10.25.png
+```{image} ../../assets/modules/10/10.25.png
 :alt: alt text
 :width: 100px
 
@@ -587,7 +592,7 @@ Now it’s time to implement your idea! Most new ideas aren’t 100% successful 
 #### Phase 4: Implement and Monitor Your Best Ideas
 Now that you have piloted your ideas and gathered feedback and data about their success, your chapter should fully implement any ideas which were successful in the “test” phase. It’s not enough to make a change once and think it will automatically continue without active monitoring. For example, your chapter might choose to introduce a modified chapter code of conduct that emphasizes allowing more leadership opportunities for women and gender-nonconforming people. It probably won’t succeed if you simply announce the change once. You’ll need to actively work to ensure women and gender-nonconforming members of your chapter are actually given meaningful opportunities to lead the chapter as well as be willing to adjust or try a new idea if you don’t achieve the impact you want.
 
-```{image} Module10_Static/10.26.png
+```{image} ../../assets/modules/10/10.26.png
 :alt: alt text
 :width: 100px
 
@@ -627,7 +632,7 @@ Since launching in 2006, it is the longest-standing index tracking the progress 
 
 ### Explore Your Gender
 
-```{image} Module10_Static/10.27.png
+```{image} ../../assets/modules/10/10.27.png
 :alt: alt text
 :width: 100px
 
@@ -641,7 +646,7 @@ In a couple of words, think about your answer to the following question:
 **The Genderbread Person**
 The Genderbread Person is a teaching tool for breaking the big concept of gender down into bite-sized, digestible pieces. This resource has evolved from version 1 to version 4. You are welcome to download the Genderbread Person and fill out the worksheet for yourself.
 
-![alt text](Module10_Static/10.28.png)
+![alt text](../../assets/modules/10/10.28.png)
 
 More information can be found on the [Genderbread website](https://www.itspronouncedmetrosexual.com/2018/10/the-genderbread-person-v4/).
 
@@ -713,4 +718,4 @@ The following competencies derived from both the Geospatial Technology Competenc
 ### Congratulations!
 Congratulations on completing Course 10: Gender Perspectives of the YouthMappers Academy series!
 
-![alt text](Module10_Static/10.29.png) -->
+![alt text](../../assets/modules/10/10.29.png) -->
