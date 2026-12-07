@@ -90,5 +90,6 @@ node --test tests/test_language_switcher.js
 python .github/scripts/build_multilingual.py --strict
 ```
 
-The Spanish introduction is a starting example: its headings are translated,
-but its body still needs translation. Other Spanish pages fall back to English.
+The Spanish introduction and first module are starting examples: their headings
+are translated, but their bodies still need translation. Other Spanish pages
+fall back to English.
