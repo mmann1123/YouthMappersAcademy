@@ -22,30 +22,34 @@ python .github/scripts/build_multilingual.py --strict
 python -m http.server 8000 --directory _build/html
 ```
 
-Open <http://localhost:8000/>. The build includes English and the available
-translations. Use the language selector to switch between versions of a page.
+Open <http://localhost:8000/>. Currently only English is available. When
+translations are added, use the language selector to switch between versions
+of a page.
 
 ## Edit and translate
 
 Lessons are Markdown files in `modules/en/`, with shared images and other
-files in `assets/`. Each language has its own directory and table of contents,
-such as `modules/es/toc.yml`. Paths in a TOC are relative to that directory.
+files in `assets/`. Each translation needs its own directory and table of
+contents, such as `modules/es/toc.yml`. Paths in a TOC are relative to that
+directory.
 
 To translate a lesson:
 
-1. Copy the English Markdown file into the language directory and translate it.
-   The filename can change, but keep its leading ID (for example `1-` for
-   module 1, `0-` for the introduction, or `EX1` for the exercise).
-2. Update the corresponding entry in the language's `toc.yml`. Translate its
+1. Create a language directory and `toc.yml`, using `modules/en/toc.yml` as a
+   starting point. Remove untranslated entries or change them to `../en/`
+   paths; the introduction (ID `0`) must remain in the TOC.
+2. Copy the English Markdown file into that directory and translate it. The
+   filename can change, but keep its leading ID (for example `1-` for module
+   1, `0-` for the introduction, or `EX1` for the exercise).
+3. Update the corresponding entry in the language's `toc.yml`. Translate its
    project title and group names as needed.
-3. Keep the lesson's numbering settings, translate its `title` and
+4. Keep the lesson's numbering settings, translate its `title` and
    `short_title`, and preserve its MyST markup and relative `../../assets/`
    links.
 
 An untranslated page can be omitted from the language's TOC or included using
 an English path, such as `../en/2-Mapping with ID Editor.md`. A language is
-unavailable in the selector on pages omitted from its TOC. The Spanish
-introduction and first lesson are examples; their bodies still need translation.
+unavailable in the selector on pages omitted from its TOC.
 
 ## Publishing
 
