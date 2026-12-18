@@ -1,0 +1,115 @@
+/* Set the default font and text size for the entire book */
+body {
+  font-family: 'Arial', sans-serif; /* Change 'Arial' to your preferred font */
+  font-size: 16px; /* Adjust the size as needed */
+  line-height: 1.6; /* Optional: Adjust line spacing for readability */
+  color: #333333; /* Optional: Set the default text color */
+}
+
+/* Optional: Customize paragraph styles */
+p {
+  font-family: inherit; /* Use the default font */
+  font-size: inherit; /* Use the default size */
+  margin-bottom: 1em; /* Add spacing between paragraphs */
+}
+
+/* Style for level 1 headings (e.g., # Heading 1) */
+h1 {
+  font-family: 'Arial', sans-serif;
+  font-size: 2.5em;
+  font-weight: bold;
+  color: #333333;
+}
+
+/* Style for level 2 headings (e.g., ## Heading 2) */
+h2 {
+  font-family: 'Arial', sans-serif;
+  font-size: 2em;
+  font-weight: bold;
+  color: #555555;
+}
+
+/* Style for level 3 headings (e.g., ### Heading 3) */
+h3 {
+  font-family: 'Arial', sans-serif;
+  font-size: 1.75em;
+  font-weight: bold;
+  color: #777777;
+}
+
+
+/* Style for level 4 headings (e.g., ### Heading 4) */
+h4 {
+  font-family: 'Arial', sans-serif;
+  font-size: 1.5em;
+  font-style: italic;
+  font-weight: bold;
+  color: #a5a5a5;
+}
+
+html.ym-fixed-toc .myst-toc > div > .myst-toc-item {
+  pointer-events: none;
+}
+
+html.ym-fixed-toc .myst-toc > div > .myst-toc-item > button[aria-controls] {
+  display: none;
+}
+
+html.ym-fixed-toc .myst-toc > div > .myst-toc-item [title] {
+  cursor: default;
+}
+
+.myst-toc {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.myst-toc > a,
+.myst-toc .collapsible-content > a {
+  border-left: 3px solid transparent;
+  border-radius: 0;
+  color: #374b6a;
+  margin: 0;
+  padding: 0.35rem 0.5rem;
+}
+
+.myst-toc > a[aria-current="page"],
+.myst-toc .collapsible-content > a[aria-current="page"] {
+  background: transparent;
+  border-left-color: #1769e0;
+  color: #1769e0;
+  font-weight: 600;
+}
+
+.myst-toc > div > .myst-toc-item {
+  margin: 1.25rem 0 0.35rem;
+  padding: 0;
+}
+
+.myst-toc > div > .myst-toc-item > [title] {
+  color: #222b38;
+  font-weight: 600;
+  padding: 0;
+}
+
+.myst-toc > div > .collapsible-content {
+  padding-left: 0.625rem;
+}
+
+html.dark .myst-toc > a,
+html.dark .myst-toc .collapsible-content > a {
+  color: #c4cfdf;
+}
+
+html.dark .myst-toc > a[aria-current="page"],
+html.dark .myst-toc .collapsible-content > a[aria-current="page"] {
+  color: #8ab4f8;
+}
+
+html.dark .myst-toc > div > .myst-toc-item > [title] {
+  color: #e5e7eb;
+}
+
+.myst-outline a[data-ym-section-number]::before {
+  content: attr(data-ym-section-number) " ";
+}

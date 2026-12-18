@@ -179,4 +179,5 @@ _build/.doctrees/environment.pickle
 # jupyter book build 
 _build/
 _build/.doctrees/
+locale/**/LC_MESSAGES/*.mo
 
